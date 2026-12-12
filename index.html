@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Jaouen</title>
+  <meta name="description" content="Daniel Jaouen: software developer with a background in operations research. Creator of Lepton, a Unix-like operating system whose userland is written in Elixir.">
+  <meta property="og:title" content="Daniel Jaouen">
+  <meta property="og:description" content="Software developer with a background in operations research. Creator of Lepton OS.">
+  <meta property="og:url" content="https://danieljaouen.com/">
+  <meta property="og:type" content="profile">
+  <link rel="canonical" href="https://danieljaouen.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --surface: #ffffff;
+      --text: #1d1c1a;
+      --muted: #5e5a53;
+      --line: #e4e0d8;
+      --accent: #6b3fa0;
+      --accent-soft: #f1ebf8;
+      --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141317;
+        --surface: #1c1b20;
+        --text: #ece9f1;
+        --muted: #a49fae;
+        --line: #2f2d35;
+        --accent: #b994e8;
+        --accent-soft: #2a2236;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 var(--sans);
+    }
+    a { color: var(--accent); text-underline-offset: 0.18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    nav { border-bottom: 1px solid var(--line); }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    nav .name { font-weight: 650; color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
+    nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-size: 15px; }
+    nav ul a { color: var(--muted); text-decoration: none; }
+    nav ul a:hover { color: var(--text); }
+
+    header.hero { padding: 72px 0 56px; }
+    .hero h1 {
+      font: 600 clamp(38px, 6vw, 56px)/1.08 var(--serif);
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+    }
+    .hero p.lede { font-size: 20px; color: var(--muted); max-width: 640px; margin: 0 0 28px; }
+    .hero p.lede strong { color: var(--text); font-weight: 600; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 9px 16px; border-radius: 8px;
+      border: 1px solid var(--line); background: var(--surface);
+      color: var(--text); text-decoration: none; font-size: 15px; font-weight: 550;
+    }
+    .button:hover { border-color: var(--accent); }
+    .button.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+    .button svg { width: 17px; height: 17px; fill: currentColor; }
+
+    section { padding: 56px 0; border-top: 1px solid var(--line); }
+    h2 {
+      font: 600 13px/1 var(--sans); text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--muted); margin: 0 0 28px;
+    }
+    h3 { font: 600 26px/1.25 var(--serif); margin: 0 0 12px; letter-spacing: -0.01em; }
+    p { margin: 0 0 16px; }
+
+    .lepton-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 8px; }
+    .lepton-head a { font-size: 15px; }
+    .stats {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+      background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+      margin: 28px 0 32px;
+    }
+    .stat { background: var(--surface); padding: 18px 18px 16px; }
+    .stat .num { display: block; font: 600 28px/1.1 var(--serif); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+    .stat .lbl { display: block; font-size: 13.5px; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+    .stack {
+      font: 13px/1.5 var(--mono); background: var(--surface); border: 1px solid var(--line);
+      border-radius: 12px; padding: 18px 20px; overflow-x: auto; color: var(--muted); margin: 0 0 32px;
+      scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+    }
+    .stack b { color: var(--text); font-weight: 600; }
+    .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 0 0 28px; padding: 0; list-style: none; }
+    .features li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+    .features h4 { margin: 0 0 6px; font-size: 16px; }
+    .features p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
+    .note { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 14px 18px; border-radius: 0 10px 10px 0; color: var(--text); font-size: 15.5px; }
+    .note p:last-child { margin: 0; }
+
+    .timeline { list-style: none; margin: 0; padding: 0; }
+    .timeline li { display: grid; grid-template-columns: 120px 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .timeline li:last-child { border-bottom: 0; }
+    .timeline .when { font: 14px/1.6 var(--mono); color: var(--muted); padding-top: 2px; }
+    .timeline h4 { margin: 0 0 4px; font-size: 17px; }
+    .timeline p { margin: 0; color: var(--muted); font-size: 15.5px; }
+    .tag { display: inline-block; font: 12px/1 var(--mono); padding: 4px 7px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); margin-left: 6px; vertical-align: 2px; }
+
+    .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .project { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; }
+    .project h4 { margin: 0 0 6px; font-size: 16px; }
+    .project h4 a { color: var(--text); text-decoration: none; }
+    .project h4 a:hover { color: var(--accent); }
+    .project p { margin: 0 0 12px; color: var(--muted); font-size: 14.5px; line-height: 1.5; flex: 1; }
+    .project .lang { font: 12.5px var(--mono); color: var(--muted); }
+
+    .skills { display: grid; grid-template-columns: 170px 1fr; gap: 12px 24px; margin: 0; }
+    .skills dt { font-weight: 600; font-size: 15.5px; }
+    .skills dd { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+    footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+    @media (max-width: 760px) {
+      nav ul { display: none; }
+      header.hero { padding: 48px 0 40px; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .features, .projects { grid-template-columns: 1fr; }
+      .timeline li { grid-template-columns: 1fr; gap: 4px; }
+      .skills { grid-template-columns: 1fr; gap: 2px; }
+      .skills dd { margin-bottom: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Site">
+    <div class="wrap">
+      <a class="name" href="/">Daniel Jaouen</a>
+      <ul>
+        <li><a href="#lepton">Lepton</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="wrap">
+        <h1>Daniel Jaouen</h1>
+        <p class="lede">
+          Software developer with a background in <strong>operations research</strong>.
+          I like functional languages, the BEAM, Lisps, and tools that work the way
+          I already do. Most recently I built <strong>Lepton</strong>, an operating
+          system whose entire userland is written in Elixir.
+        </p>
+        <div class="links">
+          <a class="button primary" href="https://github.com/danieljaouen">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a class="button" href="https://trylepton.app/">Lepton OS</a>
+          <a class="button" href="https://word-quiz.app/">Word Quiz</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="lepton">
+      <div class="wrap">
+        <h2>Featured project</h2>
+        <div class="lepton-head">
+          <h3>Lepton OS</h3>
+          <span><a href="https://trylepton.app/">trylepton.app</a> · <a href="https://github.com/danieljaouen/lepton">source</a> · <a href="https://trylepton.app/docs/">docs</a></span>
+        </div>
+        <p>
+          A Unix-like operating system for aarch64 whose entire userland (init,
+          networking, terminals, the shell, coreutils, an editor, a multiplexer,
+          git, a web server and a Wayland desktop) is written in Elixir and runs
+          on the BEAM as PID&nbsp;1. It boots from a UEFI ISO in UTM or QEMU, and
+          on Macs with Apple silicon themselves, with the Asahi kernel. It is
+          configured by your own dotfiles: Spacemacs key bindings, tmux key
+          tables, git and zsh aliases and the starship prompt are read from the
+          files themselves.
+        </p>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><span class="num">74,208</span><span class="lbl">lines of Elixir in the OS</span></div>
+          <div class="stat" role="listitem"><span class="num">223</span><span class="lbl">commands</span></div>
+          <div class="stat" role="listitem"><span class="num">902</span><span class="lbl">self-tests, run inside the OS</span></div>
+          <div class="stat" role="listitem"><span class="num">197</span><span class="lbl">releases since November&nbsp;17, 2026</span></div>
+        </div>
+
+<pre class="stack" aria-label="Lepton's layers"><b>Elixir</b>   init (PID 1) · netlink + DHCP · TTY + VT emulator · lsh · coreutils
+         le (Spacemacs) · tmux · git · gh · ssh/sshd · httpd · Photon (Wayland)
+<b>OTP 29</b>   ERTS, kernel, stdlib, ssl, crypto, ssh
+<b>Linux</b>    Alpine linux-lts in VMs · Asahi on Apple silicon · GRUB (UEFI)</pre>
+
+        <ul class="features">
+          <li>
+            <h4>The system</h4>
+            <p>Init, module loading, networking with DHCP and DNS, Wi-Fi, Bluetooth, sound, USB storage and second displays, users and sudo, services, cron, NTP and printing.</p>
+          </li>
+          <li>
+            <h4>A desktop</h4>
+            <p>Photon, a Wayland compositor with a classic desktop: taskbar, Start menu and applets. It runs Firefox natively, with input for Japanese, Korean, Arabic, Hindi and more, and dictation.</p>
+          </li>
+          <li>
+            <h4>Developer tools</h4>
+            <p>A Spacemacs-style editor with Org mode and a magit-style interface, a format-compatible git that talks to GitHub, gh, an SSH client and server, PostgreSQL, Docker, and QEMU for VMs inside Lepton.</p>
+          </li>
+          <li>
+            <h4>Security</h4>
+            <p>An encrypted data partition (dm-crypt, set up at install or converted in place, unlockable over SSH), encrypted homes, a password manager with passkeys, and post-quantum key exchange in SSH and TLS.</p>
+          </li>
+          <li>
+            <h4>Serving the web</h4>
+            <p>httpd serves files and proxies Phoenix apps (WebSockets too), with HTTPS by SNI, Let's Encrypt certificates (HTTP and DNS checks) renewed by itself, rate limits and bans. It serves this site.</p>
+          </li>
+          <li>
+            <h4>Built by itself</h4>
+            <p>The build tooling is Elixir too: cpio, FAT, ISO 9660 and El Torito writers and an ELF dependency resolver. Lepton is now developed, tested and released from inside Lepton, toolchain updates included.</p>
+          </li>
+        </ul>
+
+        <div class="note">
+          <p>
+            I've built Lepton in collaboration with Claude, Anthropic's AI model,
+            through Claude Code. I set the direction, designed the features, tried
+            them out in Lepton and decided what shipped; Claude wrote much of the
+            code with me, under the project's rules: every change comes with tests
+            and documentation, every release is tested inside a booted VM, and
+            every release gets a version bump.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <ol class="timeline" reversed>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Lepton OS <span class="tag">creator</span></h4>
+              <p>An operating system with an Elixir userland, from boot to desktop, built and released in under four weeks: almost 200 releases, each tested on the host and inside the OS. <a href="https://trylepton.app/">trylepton.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Word Quiz</h4>
+              <p>A Phoenix web app, hosted on Lepton behind its own web server. <a href="https://word-quiz.app/">word-quiz.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Native macOS apps in Swift</h4>
+              <p>2Password, a password manager with a single local encrypted vault file (AES-256-GCM, TOTP codes, CSV import), and Yvvid, a grid window manager for Apple silicon Macs.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2024</div>
+            <div>
+              <h4>Contributor to Elixir</h4>
+              <p>Added the <code>c</code> alias to <code>IEx.Helpers</code> in the Elixir language itself (merged). <a href="https://github.com/elixir-lang/elixir">elixir-lang/elixir</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2022–2024</div>
+            <div>
+              <h4>Functional programming and machine learning</h4>
+              <p>Dynamic programming in Elixir and LFE, machine learning in Elixir with Livebook and Axon, Phoenix with LiveView and Svelte, and an internet radio for the Raspberry Pi in Hy.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2019</div>
+            <div>
+              <h4>Data science, Lambda School</h4>
+              <p>Coursework in data wrangling, statistical tests, linear algebra, regression and classification, Kaggle challenges, SQL and databases, and deploying data science apps.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2018</div>
+            <div>
+              <h4>Contributor to Ansible</h4>
+              <p>Wrote the <code>homebrew_cask</code> module, added <code>upgrade_all</code> to the <code>homebrew</code> module, and fixed and extended the Homebrew modules over the years (merged). <a href="https://github.com/ansible/ansible">ansible/ansible</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2014</div>
+            <div>
+              <h4>Contributor to vim-endwise</h4>
+              <p>Added Elixir support to Tim Pope's vim-endwise (merged). <a href="https://github.com/tpope/vim-endwise">tpope/vim-endwise</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2010</div>
+            <div>
+              <h4>Cornell University <span class="tag">B.S.</span></h4>
+              <p>Operations Research: optimization (linear, integer and dynamic programming), probability, statistics, stochastic processes and simulation. It still shapes how I write software: model the problem first, then let the model's structure guide the code.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Other projects</h2>
+        <div class="projects">
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dotfiles">dotfiles</a></h4>
+            <p>My environment since 2013: Spacemacs, tmux, zsh, git and starship. Lepton reads it as its configuration.</p>
+            <span class="lang">Python · shell</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/2Password">2Password</a></h4>
+            <p>A native password manager for macOS with a local encrypted vault file, TOTP, a password generator and a secure clipboard.</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/yvvid">Yvvid</a></h4>
+            <p>Press a hotkey, drag across a grid, and the window snaps there: a Divvy-style window manager for Apple silicon.</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dynamic-programming-in-elixir">Dynamic programming</a></h4>
+            <p>Classic dynamic programming problems in functional languages, in Elixir and <a href="https://github.com/danieljaouen/dynamic-programming-in-lfe">in LFE</a>.</p>
+            <span class="lang">Elixir · LFE</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/pi-radio-hylang">pi-radio</a></h4>
+            <p>An internet radio for the Raspberry Pi, with MPD, in Hy (a Lisp on Python) and Flask.</p>
+            <span class="lang">Hy</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/phoenix_modal_example">Phoenix examples</a></h4>
+            <p>Small Phoenix and LiveView experiments: modals, Svelte components, Docker deployment.</p>
+            <span class="lang">Elixir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <dt>Languages</dt>
+          <dd>Elixir and Erlang/OTP; Python; Swift; Lisps (LFE, Hy, Emacs Lisp); shell</dd>
+          <dt>Systems</dt>
+          <dd>Linux internals, boot and init, dm-crypt and file systems, terminals and escape sequences, the Wayland protocol, networking (netlink, DHCP, DNS, TLS, SSH), aarch64 virtualization (QEMU, UTM) and Apple silicon (Asahi)</dd>
+          <dt>Web</dt>
+          <dd>Phoenix and LiveView, Svelte, HTTP servers and reverse proxies, ACME and Let's Encrypt</dd>
+          <dt>Data and math</dt>
+          <dd>Optimization and dynamic programming, statistics, machine learning in Elixir (Livebook, Axon) and Python</dd>
+          <dt>Practices</dt>
+          <dd>Test-driven releases (host and in-VM suites), documentation with every change, automation with Ansible, and working effectively with AI coding agents</dd>
+          <dt>Tools</dt>
+          <dd>git and GitHub, Emacs and Spacemacs, Vim, tmux, zsh and fish</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Daniel Jaouen</span>
+      <span>Served by Lepton's <a href="https://trylepton.app/docs/web.html">httpd</a>, written in Elixir.</span>
+    </div>
+  </footer>
+</body>
+</html>
