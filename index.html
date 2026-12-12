@@ -125,6 +125,7 @@
     .skills { display: grid; grid-template-columns: 170px 1fr; gap: 12px 24px; margin: 0; }
     .skills dt { font-weight: 600; font-size: 15.5px; }
     .skills dd { margin: 0; color: var(--muted); font-size: 15.5px; }
+    .contact-lede { font-size: 18px; color: var(--muted); max-width: 620px; margin-bottom: 24px; }
 
     footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
     footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
@@ -149,6 +150,7 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
   </nav>
@@ -370,6 +372,20 @@
           <dt>Tools</dt>
           <dd>git and GitHub, Emacs and Spacemacs, Vim, tmux, zsh and fish</dd>
         </dl>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact me</h2>
+        <p class="contact-lede">Questions about Lepton, an idea to work on together, or just to say hello: email me.</p>
+        <div class="links">
+          <a class="button primary" href="mailto:daniel@danieljaouen.com">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3h13c.83 0 1.5.67 1.5 1.5v7c0 .83-.67 1.5-1.5 1.5h-13C.67 13 0 12.33 0 11.5v-7C0 3.67.67 3 1.5 3zm.3 1.5L8 8.6l6.2-4.1H1.8zM14.5 5.8 8.4 9.9a.75.75 0 0 1-.8 0L1.5 5.8v5.7h13V5.8z"/></svg>
+            daniel@danieljaouen.com
+          </a>
+          <a class="button" href="https://github.com/danieljaouen">GitHub</a>
+        </div>
       </div>
     </section>
   </main>
