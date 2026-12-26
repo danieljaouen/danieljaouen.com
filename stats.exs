@@ -1,7 +1,8 @@
 # Sets Lepton's numbers on every page of the site, in each page's own
-# way of writing them (86,000; in Vietnamese, Spanish, German,
-# Portuguese and Italian 86.000; in French 86 000, with a narrow no-break
-# space):
+# way of writing them: 86,000; in Vietnamese, Spanish, German, Portuguese,
+# Italian and Dutch 86.000; in Swedish, Finnish and Polish 86 000, with a
+# no-break space, and in French with a narrow one. Spanish and Polish leave
+# four digits ungrouped (1067).
 #
 #     elixir stats.exs LINES COMMANDS TESTS RELEASES
 #
@@ -28,8 +29,9 @@ pages = Path.wildcard(Path.join(__DIR__, "index.html")) ++ Path.wildcard(Path.jo
 for page <- pages do
   html = File.read!(page)
   [_, lang] = Regex.run(~r/<html lang="([^"]+)"/, html)
-  sep = Map.get(%{"vi" => ".", "es" => ".", "de" => ".", "pt-BR" => ".", "it" => ".", "fr" => "\u202F"}, lang, ",")
-  format = fn n -> n |> Integer.to_string() |> String.reverse() |> String.graphemes() |> Enum.chunk_every(3) |> Enum.join(sep) |> String.reverse() end
+  sep = Map.get(%{"vi" => ".", "es" => ".", "de" => ".", "pt-BR" => ".", "it" => ".", "nl" => ".", "sv" => "\u00A0", "fi" => "\u00A0", "pl" => "\u00A0", "fr" => "\u202F"}, lang, ",")
+  format = fn n when lang in ["es", "pl"] and n < 10_000 -> Integer.to_string(n)
+    n -> n |> Integer.to_string() |> String.reverse() |> String.graphemes() |> Enum.chunk_every(3) |> Enum.join(sep) |> String.reverse() end
 
   new =
     Enum.zip(names, values)
