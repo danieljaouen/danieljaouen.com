@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Jaouen</title>
+  <meta name="description" content="Daniel Jaouen: szoftverfejlesztő, operációkutatási háttérrel. A Lepton megalkotója, egy Unix-szerű operációs rendszeré, amelynek felhasználói tere Elixirben készült.">
+  <meta property="og:title" content="Daniel Jaouen">
+  <meta property="og:description" content="Szoftverfejlesztő, operációkutatási háttérrel. A Lepton OS megalkotója.">
+  <meta property="og:url" content="https://danieljaouen.com/hu/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="hu_HU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="fil_PH">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="fi_FI">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="cs_CZ">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:locale:alternate" content="ro_RO">
+  <link rel="canonical" href="https://danieljaouen.com/hu/">
+  <link rel="alternate" hreflang="en" href="https://danieljaouen.com/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://danieljaouen.com/zh-hant/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danieljaouen.com/zh-hans/">
+  <link rel="alternate" hreflang="ja" href="https://danieljaouen.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://danieljaouen.com/ko/">
+  <link rel="alternate" hreflang="th" href="https://danieljaouen.com/th/">
+  <link rel="alternate" hreflang="vi" href="https://danieljaouen.com/vi/">
+  <link rel="alternate" hreflang="fil" href="https://danieljaouen.com/fil/">
+  <link rel="alternate" hreflang="ms" href="https://danieljaouen.com/ms/">
+  <link rel="alternate" hreflang="es" href="https://danieljaouen.com/es/">
+  <link rel="alternate" hreflang="fr" href="https://danieljaouen.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://danieljaouen.com/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://danieljaouen.com/pt-br/">
+  <link rel="alternate" hreflang="it" href="https://danieljaouen.com/it/">
+  <link rel="alternate" hreflang="nl" href="https://danieljaouen.com/nl/">
+  <link rel="alternate" hreflang="sv" href="https://danieljaouen.com/sv/">
+  <link rel="alternate" hreflang="fi" href="https://danieljaouen.com/fi/">
+  <link rel="alternate" hreflang="pl" href="https://danieljaouen.com/pl/">
+  <link rel="alternate" hreflang="cs" href="https://danieljaouen.com/cs/">
+  <link rel="alternate" hreflang="el" href="https://danieljaouen.com/el/">
+  <link rel="alternate" hreflang="hu" href="https://danieljaouen.com/hu/">
+  <link rel="alternate" hreflang="ro" href="https://danieljaouen.com/ro/">
+  <link rel="alternate" hreflang="x-default" href="https://danieljaouen.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav aria-label="Webhely">
+    <div class="wrap">
+      <a class="name" href="/hu/">Daniel Jaouen</a>
+      <div class="right">
+        <ul class="sections">
+          <li><a href="#lepton">Lepton</a></li>
+          <li><a href="#experience">Tapasztalat</a></li>
+          <li><a href="#projects">Projektek</a></li>
+          <li><a href="#skills">Készségek</a></li>
+          <li><a href="#contact">Kapcsolat</a></li>
+        </ul>
+        <details class="langs">
+          <summary aria-label="Nyelv: Magyar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm5.9 7.25h-2.7a12.7 12.7 0 0 0-1.1-5.1 6.5 6.5 0 0 1 3.8 5.1zM8 1.6c.8 1 1.6 3 1.7 5.65H6.3C6.4 4.6 7.2 2.6 8 1.6zM5.9 2.15a12.7 12.7 0 0 0-1.1 5.1H2.1a6.5 6.5 0 0 1 3.8-5.1zM2.1 8.75h2.7c.1 1.9.5 3.7 1.1 5.1a6.5 6.5 0 0 1-3.8-5.1zM8 14.4c-.8-1-1.6-3-1.7-5.65h3.4C9.6 11.4 8.8 13.4 8 14.4zm2.1-.55c.6-1.4 1-3.2 1.1-5.1h2.7a6.5 6.5 0 0 1-3.8 5.1z"/></svg><span>Magyar</span></summary>
+          <ul>
+            <li><a href="/" lang="en" hreflang="en">English</a></li>
+            <li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+            <li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+            <li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li>
+            <li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li>
+            <li><a href="/th/" lang="th" hreflang="th">ไทย</a></li>
+            <li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/fil/" lang="fil" hreflang="fil">Filipino</a></li>
+            <li><a href="/ms/" lang="ms" hreflang="ms">Bahasa Melayu</a></li>
+            <li><a href="/es/" lang="es" hreflang="es">Español</a></li>
+            <li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li>
+            <li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li>
+            <li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+            <li><a href="/it/" lang="it" hreflang="it">Italiano</a></li>
+            <li><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a></li>
+            <li><a href="/sv/" lang="sv" hreflang="sv">Svenska</a></li>
+            <li><a href="/fi/" lang="fi" hreflang="fi">Suomi</a></li>
+            <li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li>
+            <li><a href="/cs/" lang="cs" hreflang="cs">Čeština</a></li>
+            <li><a href="/el/" lang="el" hreflang="el">Ελληνικά</a></li>
+            <li><a href="/hu/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li>
+            <li><a href="/ro/" lang="ro" hreflang="ro">Română</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="wrap">
+        <h1>Daniel Jaouen</h1>
+        <p class="lede">
+          Szoftverfejlesztő vagyok, <strong>operációkutatási</strong> háttérrel. Szeretem a funkcionális nyelveket, a BEAM-et, a Lispeket és azokat az eszközöket, amelyek úgy működnek, ahogy én is dolgozom. Legutóbb a <strong>Leptont</strong> építettem meg, egy operációs rendszert, amelynek teljes felhasználói tere Elixirben készült.
+        </p>
+        <div class="links">
+          <a class="button primary" href="https://github.com/danieljaouen">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a class="button" href="https://trylepton.app/">Lepton OS</a>
+          <a class="button" href="https://word-quiz.app/">Word Quiz</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="lepton">
+      <div class="wrap">
+        <h2>Kiemelt projekt</h2>
+        <div class="lepton-head">
+          <h3>Lepton OS</h3>
+          <span><a href="https://trylepton.app/">trylepton.app</a> · <a href="https://github.com/danieljaouen/lepton">forráskód</a> · <a href="https://trylepton.app/docs/">dokumentáció</a></span>
+        </div>
+        <p>
+          Unix-szerű operációs rendszer aarch64-re, amelynek teljes felhasználói tere (init, hálózat, terminálok, a shell, coreutils, szerkesztő, multiplexer, git, webszerver és Wayland-asztal) Elixirben készült, és a BEAM-en fut PID&nbsp;1-ként. UEFI ISO-ról indul UTM-ben vagy QEMU-ban, valamint közvetlenül Apple siliconos Maceken, az Asahi kernellel. A saját dotfile-jaid konfigurálják: a Spacemacs billentyűparancsait, a tmux billentyűtábláit, a git és a zsh aliasait és a starship promptot közvetlenül a fájlokból olvassa be.
+        </p>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><span class="num" data-stat="lines">86 000</span><span class="lbl">sor Elixir a rendszerben</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="commands">236</span><span class="lbl">parancs</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="tests">1067</span><span class="lbl">önteszt, a rendszeren belül futtatva</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="releases">315</span><span class="lbl">kiadás 2026. november&nbsp;17. óta</span></div>
+        </div>
+
+<pre class="stack" aria-label="A Lepton rétegei"><b>Elixir</b>   init (PID 1) · netlink + DHCP · TTY + VT emulator · lsh · coreutils
+         le (Spacemacs) · tmux · git · gh · ssh/sshd · httpd · Photon (Wayland)
+<b>OTP 29</b>   ERTS, kernel, stdlib, ssl, crypto, ssh
+<b>Linux</b>    Alpine linux-lts in VMs · Asahi on Apple silicon · GRUB (UEFI)</pre>
+
+        <ul class="features">
+          <li>
+            <h4>A rendszer</h4>
+            <p>Init, modulbetöltés, hálózat DHCP-vel és DNS-sel, Wi-Fi, Bluetooth, hang, USB-s tárolók és második kijelzők, felhasználók és sudo, szolgáltatások, cron, NTP és nyomtatás.</p>
+          </li>
+          <li>
+            <h4>Asztali környezet</h4>
+            <p>Photon, egy Wayland-kompozitor klasszikus asztallal: tálca, Start menü és kisalkalmazások. Natívan futtatja a Firefoxot, japán, koreai, arab, hindi és más nyelvű bevitellel, valamint diktálással.</p>
+          </li>
+          <li>
+            <h4>Fejlesztőeszközök</h4>
+            <p>Spacemacs-stílusú szerkesztő Org móddal és magit-stílusú felülettel, formátumkompatibilis git, amely a GitHubbal is kommunikál, gh, SSH-kliens és -szerver, PostgreSQL, Docker, valamint QEMU virtuális gépekhez a Leptonon belül.</p>
+          </li>
+          <li>
+            <h4>Biztonság</h4>
+            <p>Titkosított adatpartíció (dm-crypt, telepítéskor létrehozva vagy helyben átalakítva, SSH-n keresztül feloldható), titkosított saját mappák, jelszókezelő passkeyekkel, valamint posztkvantum kulcscsere SSH-ban és TLS-ben.</p>
+          </li>
+          <li>
+            <h4>Webkiszolgálás</h4>
+            <p>A httpd fájlokat szolgál ki és proxyként továbbítja a Phoenix-alkalmazásokat (a WebSocketeket is), SNI szerinti HTTPS-sel, magától megújított Let's Encrypt-tanúsítványokkal (HTTP- és DNS-ellenőrzés), sebességkorlátozással és tiltásokkal. Ezt a webhelyet is ez szolgálja ki.</p>
+          </li>
+          <li>
+            <h4>Önmagát építi</h4>
+            <p>Az építőeszközök is Elixirben készültek: cpio-, FAT-, ISO 9660- és El Torito-íróprogramok és egy ELF-függőségfeloldó. A Leptont most már magából a Leptonból fejlesztik, tesztelik és adják ki, az eszközlánc frissítéseit is beleértve.</p>
+          </li>
+        </ul>
+
+        <div class="note">
+          <p>
+            A Leptont a Claude-dal, az Anthropic MI-modelljével együttműködésben építettem, a Claude Code segítségével. Én szabtam meg az irányt, terveztem meg a funkciókat, próbáltam ki őket a Leptonban, és döntöttem el, mi jelenjen meg; a kód nagy részét Claude írta velem együtt, a projekt szabályai szerint: minden változtatáshoz tesztek és dokumentáció tartozik, minden kiadást egy elindított virtuális gépben tesztelünk, és minden kiadás új verziószámot kap.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Tapasztalat</h2>
+        <ol class="timeline" reversed>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Lepton OS <span class="tag">megalkotó</span></h4>
+              <p>Operációs rendszer Elixirben írt felhasználói térrel, az indítástól az asztalig, 2026. november&nbsp;17. óta készül: <span data-stat="releases">315</span> kiadás, mindegyik tesztelve a gazdagépen és a rendszeren belül is. <a href="https://trylepton.app/">trylepton.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Word Quiz</h4>
+              <p>Phoenix-webalkalmazás, amely a Leptonon fut, a Lepton saját webszervere mögött. <a href="https://word-quiz.app/">word-quiz.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Natív macOS-alkalmazások Swiftben</h4>
+              <p>2Password, jelszókezelő egyetlen helyi, titkosított széffájllal (AES-256-GCM, TOTP-kódok, CSV-importálás), és Yvvid, rácsalapú ablakkezelő Apple siliconos Macekhez.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2024</div>
+            <div>
+              <h4>Hozzájárulás az Elixirhez</h4>
+              <p>A <code>c</code> alias hozzáadása az <code>IEx.Helpers</code> modulhoz, magában az Elixir nyelvben (beolvasztva). <a href="https://github.com/elixir-lang/elixir">elixir-lang/elixir</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2022–2024</div>
+            <div>
+              <h4>Funkcionális programozás és gépi tanulás</h4>
+              <p>Dinamikus programozás Elixirben és LFE-ben, gépi tanulás Elixirben Livebookkal és Axonnal, Phoenix LiveView-val és Svelte-tel, valamint internetes rádió Raspberry Pi-ra Hy nyelven.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2019</div>
+            <div>
+              <h4>Adattudomány, Lambda School</h4>
+              <p>Kurzusok: adatelőkészítés, statisztikai próbák, lineáris algebra, regresszió és osztályozás, Kaggle-versenyek, SQL és adatbázisok, valamint adattudományi alkalmazások telepítése.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2018</div>
+            <div>
+              <h4>Hozzájárulás az Ansible-höz</h4>
+              <p>A <code>homebrew_cask</code> modul megírása, az <code>upgrade_all</code> hozzáadása a <code>homebrew</code> modulhoz, valamint a Homebrew-modulok javítása és bővítése az évek során (beolvasztva). <a href="https://github.com/ansible/ansible">ansible/ansible</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2014</div>
+            <div>
+              <h4>Hozzájárulás a vim-endwise-hoz</h4>
+              <p>Elixir-támogatás hozzáadása Tim Pope vim-endwise bővítményéhez (beolvasztva). <a href="https://github.com/tpope/vim-endwise">tpope/vim-endwise</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2010</div>
+            <div>
+              <h4>Cornell Egyetem <span class="tag">B.S.</span></h4>
+              <p>Operációkutatás: optimalizálás (lineáris, egészértékű és dinamikus programozás), valószínűségszámítás, statisztika, sztochasztikus folyamatok és szimuláció. Ma is ez határozza meg, hogyan írok szoftvert: először modellezni a problémát, aztán hagyni, hogy a modell szerkezete vezesse a kódot.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Egyéb projektek</h2>
+        <div class="projects">
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dotfiles">dotfiles</a></h4>
+            <p>A környezetem 2013 óta: Spacemacs, tmux, zsh, git és starship. A Lepton ezt olvassa be konfigurációként.</p>
+            <span class="lang">Python · shell</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/2Password">2Password</a></h4>
+            <p>Natív jelszókezelő macOS-re helyi, titkosított széffájllal, TOTP-vel, jelszógenerátorral és biztonságos vágólappal.</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/yvvid">Yvvid</a></h4>
+            <p>Nyomj meg egy billentyűparancsot, húzd végig egy rácson, és az ablak odaugrik: Divvy-stílusú ablakkezelő Apple siliconra.</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dynamic-programming-in-elixir">Dinamikus programozás</a></h4>
+            <p>Klasszikus dinamikus programozási feladatok funkcionális nyelveken, Elixirben és <a href="https://github.com/danieljaouen/dynamic-programming-in-lfe">LFE-ben</a>.</p>
+            <span class="lang">Elixir · LFE</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/pi-radio-hylang">pi-radio</a></h4>
+            <p>Internetes rádió Raspberry Pi-ra, MPD-vel, Hy nyelven (Python alapú Lisp) és Flaskkal.</p>
+            <span class="lang">Hy</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/phoenix_modal_example">Phoenix-példák</a></h4>
+            <p>Kis kísérletek Phoenixszel és LiveView-val: modális ablakok, Svelte-komponensek, telepítés Dockerrel.</p>
+            <span class="lang">Elixir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Készségek</h2>
+        <dl class="skills">
+          <dt>Nyelvek</dt>
+          <dd>Elixir és Erlang/OTP; Python; Swift; Lispek (LFE, Hy, Emacs Lisp); shell</dd>
+          <dt>Rendszerek</dt>
+          <dd>A Linux belső működése, rendszerindítás és init, dm-crypt és fájlrendszerek, terminálok és escape-szekvenciák, a Wayland-protokoll, hálózat (netlink, DHCP, DNS, TLS, SSH), aarch64-virtualizáció (QEMU, UTM) és Apple silicon (Asahi)</dd>
+          <dt>Web</dt>
+          <dd>Phoenix és LiveView, Svelte, HTTP-szerverek és fordított proxyk, ACME és Let's Encrypt</dd>
+          <dt>Adatok és matematika</dt>
+          <dd>Optimalizálás és dinamikus programozás, statisztika, gépi tanulás Elixirben (Livebook, Axon) és Pythonban</dd>
+          <dt>Munkamódszer</dt>
+          <dd>Tesztvezérelt kiadások (tesztkészletek a gazdagépen és a virtuális gépben), dokumentáció minden változtatáshoz, automatizálás Ansible-lel és hatékony együttműködés MI-alapú kódoló ágensekkel</dd>
+          <dt>Eszközök</dt>
+          <dd>git és GitHub, Emacs és Spacemacs, Vim, tmux, zsh és fish</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Írj nekem</h2>
+        <p class="contact-lede">Kérdésed van a Leptonról, van egy ötleted, amin együtt dolgozhatnánk, vagy csak köszönnél: írj e-mailt.</p>
+        <div class="links">
+          <a class="button primary" href="mailto:daniel@danieljaouen.com">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3h13c.83 0 1.5.67 1.5 1.5v7c0 .83-.67 1.5-1.5 1.5h-13C.67 13 0 12.33 0 11.5v-7C0 3.67.67 3 1.5 3zm.3 1.5L8 8.6l6.2-4.1H1.8zM14.5 5.8 8.4 9.9a.75.75 0 0 1-.8 0L1.5 5.8v5.7h13V5.8z"/></svg>
+            daniel@danieljaouen.com
+          </a>
+          <a class="button" href="https://github.com/danieljaouen">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Daniel Jaouen</span>
+      <span>Ezt az oldalt a Lepton Elixirben írt <a href="https://trylepton.app/docs/web.html">httpd</a> szervere szolgálja ki.</span>
+    </div>
+  </footer>
+</body>
+</html>
