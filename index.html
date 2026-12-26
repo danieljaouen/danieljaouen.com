@@ -9,151 +9,53 @@
   <meta property="og:description" content="Software developer with a background in operations research. Creator of Lepton OS.">
   <meta property="og:url" content="https://danieljaouen.com/">
   <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="vi_VN">
   <link rel="canonical" href="https://danieljaouen.com/">
+  <link rel="alternate" hreflang="en" href="https://danieljaouen.com/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://danieljaouen.com/zh-hant/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danieljaouen.com/zh-hans/">
+  <link rel="alternate" hreflang="ja" href="https://danieljaouen.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://danieljaouen.com/ko/">
+  <link rel="alternate" hreflang="th" href="https://danieljaouen.com/th/">
+  <link rel="alternate" hreflang="vi" href="https://danieljaouen.com/vi/">
+  <link rel="alternate" hreflang="x-default" href="https://danieljaouen.com/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="color-scheme" content="light dark">
-  <style>
-    :root {
-      --bg: #fbfaf7;
-      --surface: #ffffff;
-      --text: #1d1c1a;
-      --muted: #5e5a53;
-      --line: #e4e0d8;
-      --accent: #6b3fa0;
-      --accent-soft: #f1ebf8;
-      --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
-      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141317;
-        --surface: #1c1b20;
-        --text: #ece9f1;
-        --muted: #a49fae;
-        --line: #2f2d35;
-        --accent: #b994e8;
-        --accent-soft: #2a2236;
-      }
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font: 17px/1.6 var(--sans);
-    }
-    a { color: var(--accent); text-underline-offset: 0.18em; }
-    a:hover { text-decoration-thickness: 2px; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
-    .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
-
-    nav { border-bottom: 1px solid var(--line); }
-    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-    nav .name { font-weight: 650; color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
-    nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-size: 15px; }
-    nav ul a { color: var(--muted); text-decoration: none; }
-    nav ul a:hover { color: var(--text); }
-
-    header.hero { padding: 72px 0 56px; }
-    .hero h1 {
-      font: 600 clamp(38px, 6vw, 56px)/1.08 var(--serif);
-      letter-spacing: -0.02em;
-      margin: 0 0 18px;
-    }
-    .hero p.lede { font-size: 20px; color: var(--muted); max-width: 640px; margin: 0 0 28px; }
-    .hero p.lede strong { color: var(--text); font-weight: 600; }
-    .links { display: flex; flex-wrap: wrap; gap: 12px; }
-    .button {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 9px 16px; border-radius: 8px;
-      border: 1px solid var(--line); background: var(--surface);
-      color: var(--text); text-decoration: none; font-size: 15px; font-weight: 550;
-    }
-    .button:hover { border-color: var(--accent); }
-    .button.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-    .button svg { width: 17px; height: 17px; fill: currentColor; }
-
-    section { padding: 56px 0; border-top: 1px solid var(--line); }
-    h2 {
-      font: 600 13px/1 var(--sans); text-transform: uppercase; letter-spacing: 0.12em;
-      color: var(--muted); margin: 0 0 28px;
-    }
-    h3 { font: 600 26px/1.25 var(--serif); margin: 0 0 12px; letter-spacing: -0.01em; }
-    p { margin: 0 0 16px; }
-
-    .lepton-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 8px; }
-    .lepton-head a { font-size: 15px; }
-    .stats {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
-      background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
-      margin: 28px 0 32px;
-    }
-    .stat { background: var(--surface); padding: 18px 18px 16px; }
-    .stat .num { display: block; font: 600 28px/1.1 var(--serif); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
-    .stat .lbl { display: block; font-size: 13.5px; color: var(--muted); margin-top: 6px; line-height: 1.35; }
-    .stack {
-      font: 13px/1.5 var(--mono); background: var(--surface); border: 1px solid var(--line);
-      border-radius: 12px; padding: 18px 20px; overflow-x: auto; color: var(--muted); margin: 0 0 32px;
-      scrollbar-width: thin; scrollbar-color: var(--line) transparent;
-    }
-    .stack b { color: var(--text); font-weight: 600; }
-    .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 0 0 28px; padding: 0; list-style: none; }
-    .features li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
-    .features h4 { margin: 0 0 6px; font-size: 16px; }
-    .features p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
-    .note { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 14px 18px; border-radius: 0 10px 10px 0; color: var(--text); font-size: 15.5px; }
-    .note p:last-child { margin: 0; }
-
-    .timeline { list-style: none; margin: 0; padding: 0; }
-    .timeline li { display: grid; grid-template-columns: 120px 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--line); }
-    .timeline li:last-child { border-bottom: 0; }
-    .timeline .when { font: 14px/1.6 var(--mono); color: var(--muted); padding-top: 2px; }
-    .timeline h4 { margin: 0 0 4px; font-size: 17px; }
-    .timeline p { margin: 0; color: var(--muted); font-size: 15.5px; }
-    .tag { display: inline-block; font: 12px/1 var(--mono); padding: 4px 7px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); margin-left: 6px; vertical-align: 2px; }
-
-    .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .project { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; }
-    .project h4 { margin: 0 0 6px; font-size: 16px; }
-    .project h4 a { color: var(--text); text-decoration: none; }
-    .project h4 a:hover { color: var(--accent); }
-    .project p { margin: 0 0 12px; color: var(--muted); font-size: 14.5px; line-height: 1.5; flex: 1; }
-    .project .lang { font: 12.5px var(--mono); color: var(--muted); }
-
-    .skills { display: grid; grid-template-columns: 170px 1fr; gap: 12px 24px; margin: 0; }
-    .skills dt { font-weight: 600; font-size: 15.5px; }
-    .skills dd { margin: 0; color: var(--muted); font-size: 15.5px; }
-    .contact-lede { font-size: 18px; color: var(--muted); max-width: 620px; margin-bottom: 24px; }
-
-    footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
-    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
-
-    @media (max-width: 760px) {
-      nav ul { display: none; }
-      header.hero { padding: 48px 0 40px; }
-      .stats { grid-template-columns: repeat(2, 1fr); }
-      .features, .projects { grid-template-columns: 1fr; }
-      .timeline li { grid-template-columns: 1fr; gap: 4px; }
-      .skills { grid-template-columns: 1fr; gap: 2px; }
-      .skills dd { margin-bottom: 12px; }
-    }
-  </style>
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <nav aria-label="Site">
     <div class="wrap">
       <a class="name" href="/">Daniel Jaouen</a>
-      <ul>
-        <li><a href="#lepton">Lepton</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <div class="right">
+        <ul class="sections">
+          <li><a href="#lepton">Lepton</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <details class="langs">
+          <summary aria-label="Language: English"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm5.9 7.25h-2.7a12.7 12.7 0 0 0-1.1-5.1 6.5 6.5 0 0 1 3.8 5.1zM8 1.6c.8 1 1.6 3 1.7 5.65H6.3C6.4 4.6 7.2 2.6 8 1.6zM5.9 2.15a12.7 12.7 0 0 0-1.1 5.1H2.1a6.5 6.5 0 0 1 3.8-5.1zM2.1 8.75h2.7c.1 1.9.5 3.7 1.1 5.1a6.5 6.5 0 0 1-3.8-5.1zM8 14.4c-.8-1-1.6-3-1.7-5.65h3.4C9.6 11.4 8.8 13.4 8 14.4zm2.1-.55c.6-1.4 1-3.2 1.1-5.1h2.7a6.5 6.5 0 0 1-3.8 5.1z"/></svg><span>English</span></summary>
+          <ul>
+            <li><a href="/" lang="en" hreflang="en" aria-current="page">English</a></li>
+            <li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+            <li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+            <li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li>
+            <li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li>
+            <li><a href="/th/" lang="th" hreflang="th">ไทย</a></li>
+            <li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          </ul>
+        </details>
+      </div>
     </div>
   </nav>
 
@@ -197,10 +99,10 @@
         </p>
 
         <div class="stats" role="list">
-          <div class="stat" role="listitem"><span class="num">86,000</span><span class="lbl">lines of Elixir in the OS</span></div>
-          <div class="stat" role="listitem"><span class="num">236</span><span class="lbl">commands</span></div>
-          <div class="stat" role="listitem"><span class="num">1,065</span><span class="lbl">self-tests, run inside the OS</span></div>
-          <div class="stat" role="listitem"><span class="num">314</span><span class="lbl">releases since November&nbsp;17, 2026</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="lines">86,000</span><span class="lbl">lines of Elixir in the OS</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="commands">236</span><span class="lbl">commands</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="tests">1,065</span><span class="lbl">self-tests, run inside the OS</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="releases">314</span><span class="lbl">releases since November&nbsp;17, 2026</span></div>
         </div>
 
 <pre class="stack" aria-label="Lepton's layers"><b>Elixir</b>   init (PID 1) · netlink + DHCP · TTY + VT emulator · lsh · coreutils
@@ -256,7 +158,7 @@
             <div class="when">2026</div>
             <div>
               <h4>Lepton OS <span class="tag">creator</span></h4>
-              <p>An operating system with an Elixir userland, from boot to desktop, in the making since November&nbsp;17, 2026: 314 releases, each tested on the host and inside the OS. <a href="https://trylepton.app/">trylepton.app</a></p>
+              <p>An operating system with an Elixir userland, from boot to desktop, in the making since November&nbsp;17, 2026: <span data-stat="releases">314</span> releases, each tested on the host and inside the OS. <a href="https://trylepton.app/">trylepton.app</a></p>
             </div>
           </li>
           <li>

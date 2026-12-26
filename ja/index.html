@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Jaouen</title>
+  <meta name="description" content="Daniel Jaouen：オペレーションズ・リサーチを背景に持つソフトウェア開発者。ユーザーランドを Elixir で書いた Unix 系オペレーティングシステム、Lepton の作者。">
+  <meta property="og:title" content="Daniel Jaouen">
+  <meta property="og:description" content="オペレーションズ・リサーチを背景に持つソフトウェア開発者。Lepton OS の作者。">
+  <meta property="og:url" content="https://danieljaouen.com/ja/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <link rel="canonical" href="https://danieljaouen.com/ja/">
+  <link rel="alternate" hreflang="en" href="https://danieljaouen.com/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://danieljaouen.com/zh-hant/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danieljaouen.com/zh-hans/">
+  <link rel="alternate" hreflang="ja" href="https://danieljaouen.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://danieljaouen.com/ko/">
+  <link rel="alternate" hreflang="th" href="https://danieljaouen.com/th/">
+  <link rel="alternate" hreflang="vi" href="https://danieljaouen.com/vi/">
+  <link rel="alternate" hreflang="x-default" href="https://danieljaouen.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav aria-label="サイト">
+    <div class="wrap">
+      <a class="name" href="/ja/">Daniel Jaouen</a>
+      <div class="right">
+        <ul class="sections">
+          <li><a href="#lepton">Lepton</a></li>
+          <li><a href="#experience">経歴</a></li>
+          <li><a href="#projects">プロジェクト</a></li>
+          <li><a href="#skills">スキル</a></li>
+          <li><a href="#contact">連絡先</a></li>
+        </ul>
+        <details class="langs">
+          <summary aria-label="言語: 日本語"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm5.9 7.25h-2.7a12.7 12.7 0 0 0-1.1-5.1 6.5 6.5 0 0 1 3.8 5.1zM8 1.6c.8 1 1.6 3 1.7 5.65H6.3C6.4 4.6 7.2 2.6 8 1.6zM5.9 2.15a12.7 12.7 0 0 0-1.1 5.1H2.1a6.5 6.5 0 0 1 3.8-5.1zM2.1 8.75h2.7c.1 1.9.5 3.7 1.1 5.1a6.5 6.5 0 0 1-3.8-5.1zM8 14.4c-.8-1-1.6-3-1.7-5.65h3.4C9.6 11.4 8.8 13.4 8 14.4zm2.1-.55c.6-1.4 1-3.2 1.1-5.1h2.7a6.5 6.5 0 0 1-3.8 5.1z"/></svg><span>日本語</span></summary>
+          <ul>
+            <li><a href="/" lang="en" hreflang="en">English</a></li>
+            <li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+            <li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+            <li><a href="/ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a></li>
+            <li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li>
+            <li><a href="/th/" lang="th" hreflang="th">ไทย</a></li>
+            <li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="wrap">
+        <h1>Daniel Jaouen</h1>
+        <p class="lede">
+          <strong>オペレーションズ・リサーチ</strong>を背景に持つソフトウェア開発者です。関数型言語、BEAM、Lisp、そして自分の普段のやり方に合うツールが好きです。最近では、ユーザーランド全体を Elixir で書いたオペレーティングシステム <strong>Lepton</strong> を作りました。
+        </p>
+        <div class="links">
+          <a class="button primary" href="https://github.com/danieljaouen">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a class="button" href="https://trylepton.app/">Lepton OS</a>
+          <a class="button" href="https://word-quiz.app/">Word Quiz</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="lepton">
+      <div class="wrap">
+        <h2>注目のプロジェクト</h2>
+        <div class="lepton-head">
+          <h3>Lepton OS</h3>
+          <span><a href="https://trylepton.app/">trylepton.app</a> · <a href="https://github.com/danieljaouen/lepton">ソース</a> · <a href="https://trylepton.app/docs/">ドキュメント</a></span>
+        </div>
+        <p>
+          aarch64 向けの Unix 系オペレーティングシステムです。ユーザーランド全体（init、ネットワーク、端末、シェル、coreutils、エディタ、端末マルチプレクサ、git、Web サーバー、Wayland デスクトップ）が Elixir で書かれており、BEAM 上で PID&nbsp;1 として動きます。UTM や QEMU では UEFI ISO から起動し、Asahi カーネルを使えば Apple シリコン搭載の Mac 本体でも動きます。設定はあなた自身の dotfiles で行います。Spacemacs のキーバインド、tmux のキーテーブル、git と zsh のエイリアス、starship のプロンプトを、それぞれのファイルから直接読み込みます。
+        </p>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><span class="num" data-stat="lines">86,000</span><span class="lbl">行の Elixir コード</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="commands">236</span><span class="lbl">個のコマンド</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="tests">1,065</span><span class="lbl">件のセルフテスト（OS 内で実行）</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="releases">314</span><span class="lbl">回のリリース（2026年11月17日から）</span></div>
+        </div>
+
+<pre class="stack" aria-label="Lepton の階層"><b>Elixir</b>   init (PID 1) · netlink + DHCP · TTY + VT emulator · lsh · coreutils
+         le (Spacemacs) · tmux · git · gh · ssh/sshd · httpd · Photon (Wayland)
+<b>OTP 29</b>   ERTS, kernel, stdlib, ssl, crypto, ssh
+<b>Linux</b>    Alpine linux-lts（VM）· Asahi（Apple シリコン）· GRUB（UEFI）</pre>
+
+        <ul class="features">
+          <li>
+            <h4>システム</h4>
+            <p>init、モジュールの読み込み、DHCP と DNS によるネットワーク、Wi-Fi、Bluetooth、サウンド、USB ストレージと 2 台目のディスプレイ、ユーザーと sudo、サービス、cron、NTP、印刷。</p>
+          </li>
+          <li>
+            <h4>デスクトップ</h4>
+            <p>Photon は、タスクバー、スタートメニュー、アプレットを備えたクラシックなデスクトップの Wayland コンポジタです。Firefox がネイティブに動き、日本語、韓国語、アラビア語、ヒンディー語などの入力と音声入力に対応しています。</p>
+          </li>
+          <li>
+            <h4>開発者ツール</h4>
+            <p>Org モードと magit 風のインターフェイスを備えた Spacemacs 風のエディタ、GitHub とやり取りできるフォーマット互換の git、gh、SSH クライアントとサーバー、PostgreSQL、Docker、そして Lepton の中で VM を動かす QEMU。</p>
+          </li>
+          <li>
+            <h4>セキュリティ</h4>
+            <p>暗号化されたデータパーティション（dm-crypt。インストール時に設定するか、その場で変換でき、SSH 経由でロック解除も可能）、暗号化されたホームディレクトリ、パスキー対応のパスワードマネージャー、SSH と TLS での耐量子鍵交換。</p>
+          </li>
+          <li>
+            <h4>Web の配信</h4>
+            <p>httpd はファイルを配信し、Phoenix アプリをプロキシします（WebSocket にも対応）。SNI による HTTPS、自動で更新される Let's Encrypt 証明書（HTTP と DNS による検証）、レート制限とアクセス禁止にも対応しています。このサイトも httpd が配信しています。</p>
+          </li>
+          <li>
+            <h4>自分自身でビルド</h4>
+            <p>ビルドツールも Elixir 製です。cpio、FAT、ISO 9660、El Torito のライターと、ELF の依存関係リゾルバーを備えています。現在 Lepton は、ツールチェーンの更新も含め、Lepton の中で開発、テスト、リリースされています。</p>
+          </li>
+        </ul>
+
+        <div class="note">
+          <p>
+            Lepton は、Anthropic の AI モデルである Claude と、Claude Code を通じて協力して作りました。私が方向性を決め、機能を設計し、Lepton で実際に試して、何をリリースするかを決めました。Claude はプロジェクトのルールに従って、私と一緒にコードの多くを書きました。そのルールとは、すべての変更にテストとドキュメントを付けること、すべてのリリースを起動した VM の中でテストすること、そしてリリースのたびにバージョンを上げることです。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>経歴</h2>
+        <ol class="timeline" reversed>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Lepton OS <span class="tag">作者</span></h4>
+              <p>起動からデスクトップまで、Elixir のユーザーランドで動くオペレーティングシステム。2026年11月17日から開発を続けており、これまでに <span data-stat="releases">314</span> 回リリースし、そのすべてをホストと OS の中でテストしています。 <a href="https://trylepton.app/">trylepton.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Word Quiz</h4>
+              <p>Lepton の上で、Lepton 自身の Web サーバーの背後にホストされている Phoenix の Web アプリ。 <a href="https://word-quiz.app/">word-quiz.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Swift によるネイティブ macOS アプリ</h4>
+              <p>ローカルの暗号化された保管庫ファイル 1 つを使うパスワードマネージャー 2Password（AES-256-GCM、TOTP コード、CSV インポート）と、Apple シリコン搭載 Mac 向けのグリッド型ウインドウマネージャー Yvvid。</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2024</div>
+            <div>
+              <h4>Elixir へのコントリビューション</h4>
+              <p>Elixir 言語本体の <code>IEx.Helpers</code> に <code>c</code> エイリアスを追加しました（マージ済み）。 <a href="https://github.com/elixir-lang/elixir">elixir-lang/elixir</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2022–2024</div>
+            <div>
+              <h4>関数型プログラミングと機械学習</h4>
+              <p>Elixir と LFE による動的計画法、Livebook と Axon を使った Elixir での機械学習、LiveView と Svelte を使った Phoenix、そして Hy で書いた Raspberry Pi 用のインターネットラジオ。</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2019</div>
+            <div>
+              <h4>データサイエンス、Lambda School</h4>
+              <p>データの整形、統計的検定、線形代数、回帰と分類、Kaggle のコンペティション、SQL とデータベース、データサイエンスアプリのデプロイを学びました。</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2018</div>
+            <div>
+              <h4>Ansible へのコントリビューション</h4>
+              <p><code>homebrew_cask</code> モジュールを書き、<code>homebrew</code> モジュールに <code>upgrade_all</code> を追加し、長年にわたって Homebrew 関連のモジュールを修正・拡張しました（マージ済み）。 <a href="https://github.com/ansible/ansible">ansible/ansible</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2014</div>
+            <div>
+              <h4>vim-endwise へのコントリビューション</h4>
+              <p>Tim Pope の vim-endwise に Elixir のサポートを追加しました（マージ済み）。 <a href="https://github.com/tpope/vim-endwise">tpope/vim-endwise</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2010</div>
+            <div>
+              <h4>コーネル大学 <span class="tag">学士（理学）</span></h4>
+              <p>オペレーションズ・リサーチ：最適化（線形計画法、整数計画法、動的計画法）、確率、統計、確率過程、シミュレーション。今でもソフトウェアの書き方の土台になっています。まず問題をモデル化し、そのモデルの構造に沿ってコードを書くのです。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>その他のプロジェクト</h2>
+        <div class="projects">
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dotfiles">dotfiles</a></h4>
+            <p>2013 年から使っている環境：Spacemacs、tmux、zsh、git、starship。Lepton はこれを自身の設定として読み込みます。</p>
+            <span class="lang">Python · shell</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/2Password">2Password</a></h4>
+            <p>ローカルの暗号化された保管庫ファイル、TOTP、パスワード生成、安全なクリップボードを備えた、macOS ネイティブのパスワードマネージャー。</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/yvvid">Yvvid</a></h4>
+            <p>ホットキーを押してグリッド上をドラッグすると、ウインドウがそこにぴたりと収まります。Apple シリコン向けの Divvy 風ウインドウマネージャー。</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dynamic-programming-in-elixir">動的計画法</a></h4>
+            <p>関数型言語で解く古典的な動的計画法の問題。Elixir 版と <a href="https://github.com/danieljaouen/dynamic-programming-in-lfe">LFE 版</a>があります。</p>
+            <span class="lang">Elixir · LFE</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/pi-radio-hylang">pi-radio</a></h4>
+            <p>MPD を使った Raspberry Pi 用のインターネットラジオ。Hy（Python 上の Lisp）と Flask で書かれています。</p>
+            <span class="lang">Hy</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/phoenix_modal_example">Phoenix のサンプル</a></h4>
+            <p>Phoenix と LiveView の小さな実験：モーダル、Svelte コンポーネント、Docker でのデプロイ。</p>
+            <span class="lang">Elixir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>スキル</h2>
+        <dl class="skills">
+          <dt>言語</dt>
+          <dd>Elixir と Erlang/OTP、Python、Swift、Lisp（LFE、Hy、Emacs Lisp）、シェル</dd>
+          <dt>システム</dt>
+          <dd>Linux の内部、ブートと init、dm-crypt とファイルシステム、端末とエスケープシーケンス、Wayland プロトコル、ネットワーク（netlink、DHCP、DNS、TLS、SSH）、aarch64 の仮想化（QEMU、UTM）、Apple シリコン（Asahi）</dd>
+          <dt>Web</dt>
+          <dd>Phoenix と LiveView、Svelte、HTTP サーバーとリバースプロキシ、ACME と Let's Encrypt</dd>
+          <dt>データと数学</dt>
+          <dd>最適化と動的計画法、統計、Elixir（Livebook、Axon）と Python での機械学習</dd>
+          <dt>開発の進め方</dt>
+          <dd>テスト駆動のリリース（ホストと VM 内のテストスイート）、変更ごとのドキュメント、Ansible による自動化、AI コーディングエージェントとの効果的な協働</dd>
+          <dt>ツール</dt>
+          <dd>git と GitHub、Emacs と Spacemacs、Vim、tmux、zsh と fish</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>お問い合わせ</h2>
+        <p class="contact-lede">Lepton についての質問、一緒に取り組みたいアイデア、ちょっとしたご挨拶など、お気軽にメールをください。</p>
+        <div class="links">
+          <a class="button primary" href="mailto:daniel@danieljaouen.com">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3h13c.83 0 1.5.67 1.5 1.5v7c0 .83-.67 1.5-1.5 1.5h-13C.67 13 0 12.33 0 11.5v-7C0 3.67.67 3 1.5 3zm.3 1.5L8 8.6l6.2-4.1H1.8zM14.5 5.8 8.4 9.9a.75.75 0 0 1-.8 0L1.5 5.8v5.7h13V5.8z"/></svg>
+            daniel@danieljaouen.com
+          </a>
+          <a class="button" href="https://github.com/danieljaouen">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Daniel Jaouen</span>
+      <span>このサイトは、Elixir で書かれた Lepton の <a href="https://trylepton.app/docs/web.html">httpd</a> で配信しています。</span>
+    </div>
+  </footer>
+</body>
+</html>

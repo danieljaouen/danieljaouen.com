@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Jaouen</title>
+  <meta name="description" content="Daniel Jaouen：具有运筹学背景的软件开发者，Lepton 的作者。Lepton 是一个类 Unix 操作系统，其用户空间由 Elixir 编写。">
+  <meta property="og:title" content="Daniel Jaouen">
+  <meta property="og:description" content="具有运筹学背景的软件开发者，Lepton OS 的作者。">
+  <meta property="og:url" content="https://danieljaouen.com/zh-hans/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <link rel="canonical" href="https://danieljaouen.com/zh-hans/">
+  <link rel="alternate" hreflang="en" href="https://danieljaouen.com/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://danieljaouen.com/zh-hant/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danieljaouen.com/zh-hans/">
+  <link rel="alternate" hreflang="ja" href="https://danieljaouen.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://danieljaouen.com/ko/">
+  <link rel="alternate" hreflang="th" href="https://danieljaouen.com/th/">
+  <link rel="alternate" hreflang="vi" href="https://danieljaouen.com/vi/">
+  <link rel="alternate" hreflang="x-default" href="https://danieljaouen.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav aria-label="网站">
+    <div class="wrap">
+      <a class="name" href="/zh-hans/">Daniel Jaouen</a>
+      <div class="right">
+        <ul class="sections">
+          <li><a href="#lepton">Lepton</a></li>
+          <li><a href="#experience">经历</a></li>
+          <li><a href="#projects">项目</a></li>
+          <li><a href="#skills">技能</a></li>
+          <li><a href="#contact">联系</a></li>
+        </ul>
+        <details class="langs">
+          <summary aria-label="语言: 简体中文"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm5.9 7.25h-2.7a12.7 12.7 0 0 0-1.1-5.1 6.5 6.5 0 0 1 3.8 5.1zM8 1.6c.8 1 1.6 3 1.7 5.65H6.3C6.4 4.6 7.2 2.6 8 1.6zM5.9 2.15a12.7 12.7 0 0 0-1.1 5.1H2.1a6.5 6.5 0 0 1 3.8-5.1zM2.1 8.75h2.7c.1 1.9.5 3.7 1.1 5.1a6.5 6.5 0 0 1-3.8-5.1zM8 14.4c-.8-1-1.6-3-1.7-5.65h3.4C9.6 11.4 8.8 13.4 8 14.4zm2.1-.55c.6-1.4 1-3.2 1.1-5.1h2.7a6.5 6.5 0 0 1-3.8 5.1z"/></svg><span>简体中文</span></summary>
+          <ul>
+            <li><a href="/" lang="en" hreflang="en">English</a></li>
+            <li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+            <li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a></li>
+            <li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li>
+            <li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li>
+            <li><a href="/th/" lang="th" hreflang="th">ไทย</a></li>
+            <li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="wrap">
+        <h1>Daniel Jaouen</h1>
+        <p class="lede">
+          具有<strong>运筹学</strong>背景的软件开发者。我喜欢函数式语言、BEAM、Lisp，以及契合我既有工作方式的工具。最近，我构建了 <strong>Lepton</strong>：一个用户空间完全由 Elixir 编写的操作系统。
+        </p>
+        <div class="links">
+          <a class="button primary" href="https://github.com/danieljaouen">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a class="button" href="https://trylepton.app/">Lepton OS</a>
+          <a class="button" href="https://word-quiz.app/">Word Quiz</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="lepton">
+      <div class="wrap">
+        <h2>精选项目</h2>
+        <div class="lepton-head">
+          <h3>Lepton OS</h3>
+          <span><a href="https://trylepton.app/">trylepton.app</a> · <a href="https://github.com/danieljaouen/lepton">源代码</a> · <a href="https://trylepton.app/docs/">文档</a></span>
+        </div>
+        <p>
+          一个面向 aarch64 的类 Unix 操作系统。它的整个用户空间（init、网络、终端、shell、coreutils、编辑器、终端复用器、git、Web 服务器和 Wayland 桌面）都由 Elixir 编写，并作为 PID&nbsp;1 运行在 BEAM 上。它可以在 UTM 或 QEMU 中从 UEFI ISO 启动，也可以借助 Asahi 内核直接运行在搭载 Apple 芯片的 Mac 上。它由你自己的 dotfiles 配置：Spacemacs 键绑定、tmux 键表、git 和 zsh 别名以及 starship 提示符，都直接从这些文件中读取。
+        </p>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><span class="num" data-stat="lines">86,000</span><span class="lbl">行 Elixir 代码</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="commands">236</span><span class="lbl">个命令</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="tests">1,065</span><span class="lbl">项自测，在系统内运行</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="releases">314</span><span class="lbl">次发布，始于 2026年11月17日</span></div>
+        </div>
+
+<pre class="stack" aria-label="Lepton 的分层"><b>Elixir</b>   init (PID 1) · netlink + DHCP · TTY + VT emulator · lsh · coreutils
+         le (Spacemacs) · tmux · git · gh · ssh/sshd · httpd · Photon (Wayland)
+<b>OTP 29</b>   ERTS, kernel, stdlib, ssl, crypto, ssh
+<b>Linux</b>    Alpine linux-lts（虚拟机）· Asahi（Apple 芯片）· GRUB（UEFI）</pre>
+
+        <ul class="features">
+          <li>
+            <h4>系统</h4>
+            <p>init、模块加载、带 DHCP 和 DNS 的网络、Wi-Fi、蓝牙、声音、USB 存储和第二显示器、用户与 sudo、服务、cron、NTP 以及打印。</p>
+          </li>
+          <li>
+            <h4>桌面</h4>
+            <p>Photon，一个带经典桌面的 Wayland 合成器：任务栏、开始菜单和小程序。它原生运行 Firefox，支持日语、韩语、阿拉伯语、印地语等语言的输入，还支持听写。</p>
+          </li>
+          <li>
+            <h4>开发者工具</h4>
+            <p>一个带 Org 模式和 magit 风格界面的 Spacemacs 风格编辑器；一个格式兼容、能与 GitHub 通信的 git；gh；SSH 客户端和服务器；PostgreSQL、Docker，以及用于在 Lepton 内运行虚拟机的 QEMU。</p>
+          </li>
+          <li>
+            <h4>安全</h4>
+            <p>加密的数据分区（dm-crypt，可在安装时设置或就地转换，可通过 SSH 解锁）、加密的主目录、支持通行密钥的密码管理器，以及 SSH 和 TLS 中的后量子密钥交换。</p>
+          </li>
+          <li>
+            <h4>Web 服务</h4>
+            <p>httpd 提供文件服务，并代理 Phoenix 应用（包括 WebSocket），支持基于 SNI 的 HTTPS、自动续期的 Let's Encrypt 证书（HTTP 和 DNS 验证）、速率限制和封禁。本站就由它提供服务。</p>
+          </li>
+          <li>
+            <h4>自己构建自己</h4>
+            <p>构建工具同样由 Elixir 编写：cpio、FAT、ISO 9660 和 El Torito 写入器，以及一个 ELF 依赖解析器。如今，Lepton 的开发、测试和发布都在 Lepton 内部完成，连工具链更新也不例外。</p>
+          </li>
+        </ul>
+
+        <div class="note">
+          <p>
+            我与 Anthropic 的 AI 模型 Claude 合作，通过 Claude Code 构建了 Lepton。我确定方向、设计功能、在 Lepton 中试用，并决定发布哪些内容；Claude 与我一起编写了很多代码，并遵守项目的规则：每项改动都附带测试和文档，每个版本都在启动后的虚拟机中测试，每次发布都会升级版本号。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>经历</h2>
+        <ol class="timeline" reversed>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Lepton OS <span class="tag">创建者</span></h4>
+              <p>一个拥有 Elixir 用户空间的操作系统，从启动到桌面，自 2026年11月17日起开发至今：已发布 <span data-stat="releases">314</span> 个版本，每个版本都在宿主机和系统内部测试过。 <a href="https://trylepton.app/">trylepton.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Word Quiz</h4>
+              <p>一个 Phoenix Web 应用，托管在 Lepton 上，由 Lepton 自己的 Web 服务器提供服务。 <a href="https://word-quiz.app/">word-quiz.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>用 Swift 编写的原生 macOS 应用</h4>
+              <p>2Password：一个使用单个本地加密保险库文件的密码管理器（AES-256-GCM、TOTP 验证码、CSV 导入）；Yvvid：一个面向 Apple 芯片 Mac 的网格窗口管理器。</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2024</div>
+            <div>
+              <h4>Elixir 贡献者</h4>
+              <p>在 Elixir 语言本身的 <code>IEx.Helpers</code> 中添加了 <code>c</code> 别名（已合并）。 <a href="https://github.com/elixir-lang/elixir">elixir-lang/elixir</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2022–2024</div>
+            <div>
+              <h4>函数式编程与机器学习</h4>
+              <p>用 Elixir 和 LFE 实现动态规划，借助 Livebook 和 Axon 在 Elixir 中做机器学习，使用 LiveView 和 Svelte 开发 Phoenix 应用，以及用 Hy 为 Raspberry Pi 编写的网络收音机。</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2019</div>
+            <div>
+              <h4>数据科学，Lambda School</h4>
+              <p>课程涵盖数据整理、统计检验、线性代数、回归与分类、Kaggle 竞赛、SQL 与数据库，以及数据科学应用的部署。</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2018</div>
+            <div>
+              <h4>Ansible 贡献者</h4>
+              <p>编写了 <code>homebrew_cask</code> 模块，为 <code>homebrew</code> 模块添加了 <code>upgrade_all</code>，并多年来修复和扩展了 Homebrew 相关模块（均已合并）。 <a href="https://github.com/ansible/ansible">ansible/ansible</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2014</div>
+            <div>
+              <h4>vim-endwise 贡献者</h4>
+              <p>为 Tim Pope 的 vim-endwise 添加了 Elixir 支持（已合并）。 <a href="https://github.com/tpope/vim-endwise">tpope/vim-endwise</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2010</div>
+            <div>
+              <h4>康奈尔大学 <span class="tag">理学学士</span></h4>
+              <p>运筹学：最优化（线性规划、整数规划和动态规划）、概率论、统计学、随机过程与仿真。它至今仍影响着我写软件的方式：先为问题建模，再让模型的结构指引代码。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>其他项目</h2>
+        <div class="projects">
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dotfiles">dotfiles</a></h4>
+            <p>我从 2013 年起使用的环境：Spacemacs、tmux、zsh、git 和 starship。Lepton 把它当作自己的配置来读取。</p>
+            <span class="lang">Python · shell</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/2Password">2Password</a></h4>
+            <p>一款 macOS 原生密码管理器，使用本地加密保险库文件，支持 TOTP、密码生成器和安全剪贴板。</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/yvvid">Yvvid</a></h4>
+            <p>按下快捷键，在网格上拖动，窗口就会贴靠到那里：一个面向 Apple 芯片、类似 Divvy 的窗口管理器。</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dynamic-programming-in-elixir">动态规划</a></h4>
+            <p>用函数式语言解决经典的动态规划问题，有 Elixir 版和 <a href="https://github.com/danieljaouen/dynamic-programming-in-lfe">LFE 版</a>。</p>
+            <span class="lang">Elixir · LFE</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/pi-radio-hylang">pi-radio</a></h4>
+            <p>一台运行在 Raspberry Pi 上的网络收音机，使用 MPD，用 Hy（基于 Python 的 Lisp）和 Flask 编写。</p>
+            <span class="lang">Hy</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/phoenix_modal_example">Phoenix 示例</a></h4>
+            <p>Phoenix 和 LiveView 的小实验：模态框、Svelte 组件、Docker 部署。</p>
+            <span class="lang">Elixir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>技能</h2>
+        <dl class="skills">
+          <dt>编程语言</dt>
+          <dd>Elixir 与 Erlang/OTP；Python；Swift；Lisp（LFE、Hy、Emacs Lisp）；shell</dd>
+          <dt>系统</dt>
+          <dd>Linux 内部机制、启动与 init、dm-crypt 与文件系统、终端与转义序列、Wayland 协议、网络（netlink、DHCP、DNS、TLS、SSH）、aarch64 虚拟化（QEMU、UTM）以及 Apple 芯片（Asahi）</dd>
+          <dt>Web</dt>
+          <dd>Phoenix 与 LiveView、Svelte、HTTP 服务器与反向代理、ACME 与 Let's Encrypt</dd>
+          <dt>数据与数学</dt>
+          <dd>最优化与动态规划、统计学、使用 Elixir（Livebook、Axon）和 Python 的机器学习</dd>
+          <dt>实践</dt>
+          <dd>测试驱动的发布（宿主机和虚拟机内的测试套件）、每次改动都附带文档、用 Ansible 实现自动化，以及与 AI 编程智能体高效协作</dd>
+          <dt>工具</dt>
+          <dd>git 与 GitHub、Emacs 与 Spacemacs、Vim、tmux、zsh 与 fish</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>联系我</h2>
+        <p class="contact-lede">关于 Lepton 的问题、想一起做的点子，或者只是打个招呼：欢迎给我发邮件。</p>
+        <div class="links">
+          <a class="button primary" href="mailto:daniel@danieljaouen.com">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3h13c.83 0 1.5.67 1.5 1.5v7c0 .83-.67 1.5-1.5 1.5h-13C.67 13 0 12.33 0 11.5v-7C0 3.67.67 3 1.5 3zm.3 1.5L8 8.6l6.2-4.1H1.8zM14.5 5.8 8.4 9.9a.75.75 0 0 1-.8 0L1.5 5.8v5.7h13V5.8z"/></svg>
+            daniel@danieljaouen.com
+          </a>
+          <a class="button" href="https://github.com/danieljaouen">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Daniel Jaouen</span>
+      <span>本站由 Lepton 的 <a href="https://trylepton.app/docs/web.html">httpd</a> 提供服务，它由 Elixir 编写。</span>
+    </div>
+  </footer>
+</body>
+</html>

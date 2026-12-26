@@ -1,0 +1,169 @@
+:root {
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --text: #1d1c1a;
+  --muted: #5e5a53;
+  --line: #e4e0d8;
+  --accent: #6b3fa0;
+  --accent-soft: #f1ebf8;
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141317;
+    --surface: #1c1b20;
+    --text: #ece9f1;
+    --muted: #a49fae;
+    --line: #2f2d35;
+    --accent: #b994e8;
+    --accent-soft: #2a2236;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 var(--sans);
+}
+a { color: var(--accent); text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+nav { border-bottom: 1px solid var(--line); }
+nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+nav .name { font-weight: 650; color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
+nav .right { display: flex; align-items: center; gap: 22px; }
+nav .sections { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-size: 15px; }
+nav .sections a { color: var(--muted); text-decoration: none; }
+nav .sections a:hover { color: var(--text); }
+
+header.hero { padding: 72px 0 56px; }
+.hero h1 {
+  font: 600 clamp(38px, 6vw, 56px)/1.08 var(--serif);
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+}
+.hero p.lede { font-size: 20px; color: var(--muted); max-width: 640px; margin: 0 0 28px; }
+.hero p.lede strong { color: var(--text); font-weight: 600; }
+.links { display: flex; flex-wrap: wrap; gap: 12px; }
+.button {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 16px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--surface);
+  color: var(--text); text-decoration: none; font-size: 15px; font-weight: 550;
+}
+.button:hover { border-color: var(--accent); }
+.button.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.button svg { width: 17px; height: 17px; fill: currentColor; }
+
+section { padding: 56px 0; border-top: 1px solid var(--line); }
+h2 {
+  font: 600 13px/1 var(--sans); text-transform: uppercase; letter-spacing: 0.12em;
+  color: var(--muted); margin: 0 0 28px;
+}
+h3 { font: 600 26px/1.25 var(--serif); margin: 0 0 12px; letter-spacing: -0.01em; }
+p { margin: 0 0 16px; }
+
+.lepton-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 8px; }
+.lepton-head a { font-size: 15px; }
+.stats {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+  margin: 28px 0 32px;
+}
+.stat { background: var(--surface); padding: 18px 18px 16px; }
+.stat .num { display: block; font: 600 28px/1.1 var(--serif); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.stat .lbl { display: block; font-size: 13.5px; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+.stack {
+  font: 13px/1.5 var(--mono); background: var(--surface); border: 1px solid var(--line);
+  border-radius: 12px; padding: 18px 20px; overflow-x: auto; color: var(--muted); margin: 0 0 32px;
+  scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+}
+.stack b { color: var(--text); font-weight: 600; }
+.features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 0 0 28px; padding: 0; list-style: none; }
+.features li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+.features h4 { margin: 0 0 6px; font-size: 16px; }
+.features p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
+.note { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 14px 18px; border-radius: 0 10px 10px 0; color: var(--text); font-size: 15.5px; }
+.note p:last-child { margin: 0; }
+
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li { display: grid; grid-template-columns: 120px 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.timeline li:last-child { border-bottom: 0; }
+.timeline .when { font: 14px/1.6 var(--mono); color: var(--muted); padding-top: 2px; }
+.timeline h4 { margin: 0 0 4px; font-size: 17px; }
+.timeline p { margin: 0; color: var(--muted); font-size: 15.5px; }
+.tag { display: inline-block; font: 12px/1 var(--mono); padding: 4px 7px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); margin-left: 6px; vertical-align: 2px; }
+
+.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.project { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; }
+.project h4 { margin: 0 0 6px; font-size: 16px; }
+.project h4 a { color: var(--text); text-decoration: none; }
+.project h4 a:hover { color: var(--accent); }
+.project p { margin: 0 0 12px; color: var(--muted); font-size: 14.5px; line-height: 1.5; flex: 1; }
+.project .lang { font: 12.5px var(--mono); color: var(--muted); }
+
+.skills { display: grid; grid-template-columns: 170px 1fr; gap: 12px 24px; margin: 0; }
+.skills dt { font-weight: 600; font-size: 15.5px; }
+.skills dd { margin: 0; color: var(--muted); font-size: 15.5px; }
+.contact-lede { font-size: 18px; color: var(--muted); max-width: 620px; margin-bottom: 24px; }
+
+footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+/* The language menu: a list that opens under its button, no script needed. */
+.langs { position: relative; font-size: 15px; }
+.langs summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  color: var(--muted); padding: 6px 4px; border-radius: 6px; user-select: none;
+}
+.langs summary::-webkit-details-marker { display: none; }
+.langs summary:hover, .langs[open] summary { color: var(--text); }
+.langs summary svg { width: 15px; height: 15px; fill: currentColor; flex: none; }
+.langs summary::after {
+  content: ""; width: 5px; height: 5px; margin: 0 2px 3px 2px;
+  border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+.langs ul {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 10;
+  min-width: 170px; margin: 0; padding: 6px; list-style: none;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+.langs a {
+  display: block; padding: 7px 12px; border-radius: 6px; white-space: nowrap;
+  color: var(--text); text-decoration: none; font-family: var(--sans);
+}
+.langs a:hover { background: var(--accent-soft); }
+.langs a[aria-current] { color: var(--accent); font-weight: 600; }
+
+/* Each language's own system fonts (so Chinese, Japanese and Korean get their own forms of the characters they share). */
+:lang(zh-Hant) { --sans: system-ui, -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif; }
+:lang(zh-Hans) { --sans: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+:lang(ja) { --sans: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, "Noto Sans CJK JP", "Noto Sans JP", sans-serif; }
+:lang(ko) { --sans: system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", sans-serif; }
+:lang(th) { --sans: system-ui, -apple-system, "Segoe UI", Thonburi, "Leelawadee UI", "Noto Sans Thai", sans-serif; }
+/* (Korean breaks lines between words; Thai's stacked marks need taller lines) */
+body:lang(zh), body:lang(ja), body:lang(ko) { line-height: 1.75; }
+body:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+body:lang(th) { line-height: 1.85; }
+h2:lang(zh), h2:lang(ja), h2:lang(ko) { font-size: 14px; letter-spacing: 0.08em; }
+h2:lang(th) { font-size: 14px; letter-spacing: 0.02em; }
+:lang(th) .stat .lbl, :lang(zh) .stat .lbl, :lang(ja) .stat .lbl, :lang(ko) .stat .lbl { line-height: 1.55; }
+:lang(th) .features p, :lang(th) .project p, :lang(th) .timeline p, :lang(th) .skills dd { line-height: 1.8; }
+
+@media (max-width: 760px) {
+
+  nav .sections { display: none; }
+  header.hero { padding: 48px 0 40px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .features, .projects { grid-template-columns: 1fr; }
+  .timeline li { grid-template-columns: 1fr; gap: 4px; }
+  .skills { grid-template-columns: 1fr; gap: 2px; }
+  .skills dd { margin-bottom: 12px; }
+}
