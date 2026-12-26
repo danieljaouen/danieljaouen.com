@@ -1,6 +1,6 @@
 # danieljaouen.com
 
-My personal site: one static page in twenty-two languages (no build step, no
+My personal site: one static page in twenty-four languages (no build step, no
 external fonts or scripts), served at <https://danieljaouen.com/> by
 [Lepton](https://trylepton.app/)'s `httpd`.
 
@@ -28,9 +28,11 @@ external fonts or scripts), served at <https://danieljaouen.com/> by
 | `el/index.html` | Greek |
 | `hu/index.html` | Hungarian |
 | `ro/index.html` | Romanian |
+| `bg/index.html` | Bulgarian |
+| `hr/index.html` | Croatian |
 
 The pages share `style.css` and have the same markup: a change to one
-(a new section, a link) goes in all twenty-two. Each page lists the others in
+(a new section, a link) goes in all twenty-four. Each page lists the others in
 its language menu and in `<link rel="alternate" hreflang>`.
 
 Lepton's numbers (lines, commands, tests, releases) are set on every page
