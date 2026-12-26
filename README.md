@@ -1,6 +1,6 @@
 # danieljaouen.com
 
-My personal site: one static page in thirteen languages (no build step, no
+My personal site: one static page in fourteen languages (no build step, no
 external fonts or scripts), served at <https://danieljaouen.com/> by
 [Lepton](https://trylepton.app/)'s `httpd`.
 
@@ -19,14 +19,15 @@ external fonts or scripts), served at <https://danieljaouen.com/> by
 | `fr/index.html` | French |
 | `de/index.html` | German |
 | `pt-br/index.html` | Portuguese (Brazil) |
+| `it/index.html` | Italian |
 
 The pages share `style.css` and have the same markup: a change to one
-(a new section, a link) goes in all thirteen. Each page lists the others in
+(a new section, a link) goes in all fourteen. Each page lists the others in
 its language menu and in `<link rel="alternate" hreflang>`.
 
 Lepton's numbers (lines, commands, tests, releases) are set on every page
-at once, written each page's way (Vietnamese, Spanish, German and Portuguese
-write 86.000, French 86 000):
+at once, written each page's way (Vietnamese, Spanish, German, Portuguese and
+Italian write 86.000, French 86 000):
 
 ```sh
 elixir stats.exs 86000 236 1067 315   # LINES COMMANDS TESTS RELEASES
