@@ -1,5 +1,6 @@
 # Sets Lepton's numbers on every page of the site, in each page's own
-# way of writing them (86,000; in Vietnamese 86.000):
+# way of writing them (86,000; in Vietnamese and Spanish 86.000; in
+# French 86 000, with a narrow no-break space):
 #
 #     elixir stats.exs LINES COMMANDS TESTS RELEASES
 #
@@ -26,7 +27,7 @@ pages = Path.wildcard(Path.join(__DIR__, "index.html")) ++ Path.wildcard(Path.jo
 for page <- pages do
   html = File.read!(page)
   [_, lang] = Regex.run(~r/<html lang="([^"]+)"/, html)
-  sep = if lang == "vi", do: ".", else: ","
+  sep = Map.get(%{"vi" => ".", "es" => ".", "fr" => "\u202F"}, lang, ",")
   format = fn n -> n |> Integer.to_string() |> String.reverse() |> String.graphemes() |> Enum.chunk_every(3) |> Enum.join(sep) |> String.reverse() end
 
   new =
