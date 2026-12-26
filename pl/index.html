@@ -27,6 +27,8 @@
   <meta property="og:locale:alternate" content="nl_NL">
   <meta property="og:locale:alternate" content="sv_SE">
   <meta property="og:locale:alternate" content="fi_FI">
+  <meta property="og:locale:alternate" content="cs_CZ">
+  <meta property="og:locale:alternate" content="el_GR">
   <link rel="canonical" href="https://danieljaouen.com/pl/">
   <link rel="alternate" hreflang="en" href="https://danieljaouen.com/">
   <link rel="alternate" hreflang="zh-Hant" href="https://danieljaouen.com/zh-hant/">
@@ -46,6 +48,8 @@
   <link rel="alternate" hreflang="sv" href="https://danieljaouen.com/sv/">
   <link rel="alternate" hreflang="fi" href="https://danieljaouen.com/fi/">
   <link rel="alternate" hreflang="pl" href="https://danieljaouen.com/pl/">
+  <link rel="alternate" hreflang="cs" href="https://danieljaouen.com/cs/">
+  <link rel="alternate" hreflang="el" href="https://danieljaouen.com/el/">
   <link rel="alternate" hreflang="x-default" href="https://danieljaouen.com/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
@@ -86,6 +90,8 @@
             <li><a href="/sv/" lang="sv" hreflang="sv">Svenska</a></li>
             <li><a href="/fi/" lang="fi" hreflang="fi">Suomi</a></li>
             <li><a href="/pl/" lang="pl" hreflang="pl" aria-current="page">Polski</a></li>
+            <li><a href="/cs/" lang="cs" hreflang="cs">Čeština</a></li>
+            <li><a href="/el/" lang="el" hreflang="el">Ελληνικά</a></li>
           </ul>
         </details>
       </div>
@@ -97,7 +103,7 @@
       <div class="wrap">
         <h1>Daniel Jaouen</h1>
         <p class="lede">
-          Tworzę oprogramowanie i mam wykształcenie z zakresu <strong>badań operacyjnych</strong>. Lubię języki funkcyjne, BEAM, Lispy i narzędzia, które pasują do mojego sposobu pracy. Mój najnowszy projekt to <strong>Lepton</strong>, system operacyjny, którego cała przestrzeń użytkownika jest napisana w Elixirze.
+          Tworzę oprogramowanie i&nbsp;mam wykształcenie z&nbsp;zakresu <strong>badań operacyjnych</strong>. Lubię języki funkcyjne, BEAM, Lispy i&nbsp;narzędzia, które pasują do mojego sposobu pracy. Mój najnowszy projekt to <strong>Lepton</strong>, system operacyjny, którego cała przestrzeń użytkownika jest napisana w&nbsp;Elixirze.
         </p>
         <div class="links">
           <a class="button primary" href="https://github.com/danieljaouen">
@@ -118,13 +124,13 @@
           <span><a href="https://trylepton.app/">trylepton.app</a> · <a href="https://github.com/danieljaouen/lepton">kod źródłowy</a> · <a href="https://trylepton.app/docs/">dokumentacja</a></span>
         </div>
         <p>
-          Uniksopodobny system operacyjny dla aarch64, którego cała przestrzeń użytkownika (init, sieć, terminale, powłoka, coreutils, edytor, multiplekser, git, serwer WWW i pulpit Wayland) jest napisana w Elixirze i działa na maszynie BEAM jako PID&nbsp;1. Uruchamia się z obrazu ISO UEFI w UTM lub QEMU, a także bezpośrednio na Macach z Apple silicon, z jądrem Asahi. Konfigurują go Twoje własne dotfiles: skróty klawiszowe Spacemacs, tablice klawiszy tmux, aliasy git i zsh oraz prompt starship są czytane wprost z tych plików.
+          Uniksopodobny system operacyjny dla aarch64, którego cała przestrzeń użytkownika (init, sieć, terminale, powłoka, coreutils, edytor, multiplekser, git, serwer WWW i&nbsp;pulpit Wayland) jest napisana w&nbsp;Elixirze i&nbsp;działa na maszynie BEAM jako PID&nbsp;1. Uruchamia się z&nbsp;obrazu ISO UEFI w&nbsp;UTM lub QEMU, a&nbsp;także bezpośrednio na Macach z&nbsp;Apple silicon, z&nbsp;jądrem Asahi. Konfigurują go Twoje własne dotfiles: skróty klawiszowe Spacemacs, tablice klawiszy tmux, aliasy git i&nbsp;zsh oraz prompt starship są czytane wprost z&nbsp;tych plików.
         </p>
 
         <div class="stats" role="list">
-          <div class="stat" role="listitem"><span class="num" data-stat="lines">86 000</span><span class="lbl">wierszy Elixira w systemie</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="lines">86 000</span><span class="lbl">wierszy Elixira w&nbsp;systemie</span></div>
           <div class="stat" role="listitem"><span class="num" data-stat="commands">236</span><span class="lbl">poleceń</span></div>
-          <div class="stat" role="listitem"><span class="num" data-stat="tests">1067</span><span class="lbl">autotestów, uruchamianych w systemie</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="tests">1067</span><span class="lbl">autotestów, uruchamianych w&nbsp;systemie</span></div>
           <div class="stat" role="listitem"><span class="num" data-stat="releases">315</span><span class="lbl">wydań od 17&nbsp;listopada 2026</span></div>
         </div>
 
@@ -136,33 +142,33 @@
         <ul class="features">
           <li>
             <h4>System</h4>
-            <p>Init, ładowanie modułów, sieć z DHCP i DNS, Wi-Fi, Bluetooth, dźwięk, pamięć masowa USB i dodatkowe ekrany, użytkownicy i sudo, usługi, cron, NTP i drukowanie.</p>
+            <p>Init, ładowanie modułów, sieć z&nbsp;DHCP i&nbsp;DNS, Wi-Fi, Bluetooth, dźwięk, pamięć masowa USB i&nbsp;dodatkowe ekrany, użytkownicy i&nbsp;sudo, usługi, cron, NTP i&nbsp;drukowanie.</p>
           </li>
           <li>
             <h4>Pulpit</h4>
-            <p>Photon, kompozytor Wayland z klasycznym pulpitem: pasek zadań, menu Start i aplety. Uruchamia natywnie Firefoksa, z wprowadzaniem tekstu po japońsku, koreańsku, arabsku, w hindi i innych językach, a także dyktowaniem.</p>
+            <p>Photon, kompozytor Wayland z&nbsp;klasycznym pulpitem: pasek zadań, menu Start i&nbsp;aplety. Uruchamia natywnie Firefoksa, z&nbsp;wprowadzaniem tekstu po japońsku, koreańsku, arabsku, w&nbsp;hindi i&nbsp;innych językach, a&nbsp;także dyktowaniem.</p>
           </li>
           <li>
             <h4>Narzędzia programistyczne</h4>
-            <p>Edytor w stylu Spacemacs z trybem Org i interfejsem w stylu magit, zgodny formatowo git, który komunikuje się z GitHubem, gh, klient i serwer SSH, PostgreSQL, Docker oraz QEMU do maszyn wirtualnych wewnątrz Leptona.</p>
+            <p>Edytor w&nbsp;stylu Spacemacs z&nbsp;trybem Org i&nbsp;interfejsem w&nbsp;stylu magit, zgodny formatowo git, który komunikuje się z&nbsp;GitHubem, gh, klient i&nbsp;serwer SSH, PostgreSQL, Docker oraz QEMU do maszyn wirtualnych wewnątrz Leptona.</p>
           </li>
           <li>
             <h4>Bezpieczeństwo</h4>
-            <p>Szyfrowana partycja danych (dm-crypt, tworzona przy instalacji lub konwertowana na miejscu, odblokowywana przez SSH), szyfrowane katalogi domowe, menedżer haseł z kluczami dostępu oraz postkwantowa wymiana kluczy w SSH i TLS.</p>
+            <p>Szyfrowana partycja danych (dm-crypt, tworzona przy instalacji lub konwertowana na miejscu, odblokowywana przez SSH), szyfrowane katalogi domowe, menedżer haseł z&nbsp;kluczami dostępu oraz postkwantowa wymiana kluczy w&nbsp;SSH i&nbsp;TLS.</p>
           </li>
           <li>
             <h4>Serwer WWW</h4>
-            <p>httpd serwuje pliki i działa jako proxy dla aplikacji Phoenix (także WebSocketów), z HTTPS według SNI, certyfikatami Let's Encrypt (weryfikacja HTTP i DNS), które sam odnawia, limitami żądań i blokadami. To on serwuje tę witrynę.</p>
+            <p>httpd serwuje pliki i&nbsp;działa jako proxy dla aplikacji Phoenix (także WebSocketów), z&nbsp;HTTPS według SNI, certyfikatami Let's Encrypt (weryfikacja HTTP i&nbsp;DNS), które sam odnawia, limitami żądań i&nbsp;blokadami. To on serwuje tę witrynę.</p>
           </li>
           <li>
             <h4>Budowany przez samego siebie</h4>
-            <p>Narzędzia do budowania też są napisane w Elixirze: generatory cpio, FAT, ISO 9660 i El Torito oraz resolver zależności ELF. Lepton jest teraz rozwijany, testowany i wydawany z wnętrza samego Leptona, łącznie z aktualizacjami toolchaina.</p>
+            <p>Narzędzia do budowania też są napisane w&nbsp;Elixirze: generatory cpio, FAT, ISO 9660 i&nbsp;El Torito oraz resolver zależności ELF. Lepton jest teraz rozwijany, testowany i&nbsp;wydawany z&nbsp;wnętrza samego Leptona, łącznie z&nbsp;aktualizacjami toolchaina.</p>
           </li>
         </ul>
 
         <div class="note">
           <p>
-            Lepton powstaje we współpracy z Claude, modelem AI firmy Anthropic, za pośrednictwem Claude Code. Do mnie należą kierunek, projekt funkcji, ich sprawdzanie w Leptonie i decyzje o tym, co trafia do wydania; Claude pisze ze mną dużą część kodu według zasad projektu: każda zmiana ma testy i dokumentację, każde wydanie jest testowane w uruchomionej maszynie wirtualnej i każde wydanie dostaje nowy numer wersji.
+            Lepton powstaje we współpracy z&nbsp;Claude, modelem AI firmy Anthropic, za pośrednictwem Claude Code. Do mnie należą kierunek, projekt funkcji, ich sprawdzanie w&nbsp;Leptonie i&nbsp;decyzje o&nbsp;tym, co trafia do wydania; Claude pisze ze mną dużą część kodu według zasad projektu: każda zmiana ma testy i&nbsp;dokumentację, każde wydanie jest testowane w&nbsp;uruchomionej maszynie wirtualnej i&nbsp;każde wydanie dostaje nowy numer wersji.
           </p>
         </div>
       </div>
@@ -176,55 +182,55 @@
             <div class="when">2026</div>
             <div>
               <h4>Lepton OS <span class="tag">projekt własny</span></h4>
-              <p>System operacyjny z przestrzenią użytkownika w Elixirze, od rozruchu po pulpit, rozwijany od 17&nbsp;listopada 2026: <span data-stat="releases">315</span> wydań, każde przetestowane na hoście i wewnątrz systemu. <a href="https://trylepton.app/">trylepton.app</a></p>
+              <p>System operacyjny z&nbsp;przestrzenią użytkownika w&nbsp;Elixirze, od rozruchu po pulpit, rozwijany od 17&nbsp;listopada 2026: <span data-stat="releases">315</span> wydań, każde przetestowane na hoście i&nbsp;wewnątrz systemu. <a href="https://trylepton.app/">trylepton.app</a></p>
             </div>
           </li>
           <li>
             <div class="when">2026</div>
             <div>
               <h4>Word Quiz</h4>
-              <p>Aplikacja webowa w Phoenix, hostowana na Leptonie za jego własnym serwerem WWW. <a href="https://word-quiz.app/">word-quiz.app</a></p>
+              <p>Aplikacja webowa w&nbsp;Phoenix, hostowana na Leptonie za jego własnym serwerem WWW. <a href="https://word-quiz.app/">word-quiz.app</a></p>
             </div>
           </li>
           <li>
             <div class="when">2026</div>
             <div>
-              <h4>Natywne aplikacje na macOS w Swifcie</h4>
-              <p>2Password, menedżer haseł z jednym lokalnym zaszyfrowanym plikiem sejfu (AES-256-GCM, kody TOTP, import CSV), oraz Yvvid, menedżer okien oparty na siatce dla Maców z Apple silicon.</p>
+              <h4>Natywne aplikacje na macOS w&nbsp;Swifcie</h4>
+              <p>2Password, menedżer haseł z&nbsp;jednym lokalnym zaszyfrowanym plikiem sejfu (AES-256-GCM, kody TOTP, import CSV), oraz Yvvid, menedżer okien oparty na siatce dla Maców z&nbsp;Apple silicon.</p>
             </div>
           </li>
           <li>
             <div class="when">2024</div>
             <div>
-              <h4>Wkład w Elixir</h4>
-              <p>Dodanie aliasu <code>c</code> do <code>IEx.Helpers</code> w samym języku Elixir (scalone). <a href="https://github.com/elixir-lang/elixir">elixir-lang/elixir</a></p>
+              <h4>Wkład w&nbsp;Elixir</h4>
+              <p>Dodanie aliasu <code>c</code> do <code>IEx.Helpers</code> w&nbsp;samym języku Elixir (scalone). <a href="https://github.com/elixir-lang/elixir">elixir-lang/elixir</a></p>
             </div>
           </li>
           <li>
             <div class="when">2022–2024</div>
             <div>
-              <h4>Programowanie funkcyjne i uczenie maszynowe</h4>
-              <p>Programowanie dynamiczne w Elixirze i LFE, uczenie maszynowe w Elixirze z Livebookiem i Axonem, Phoenix z LiveView i Svelte oraz radio internetowe dla Raspberry Pi w Hy.</p>
+              <h4>Programowanie funkcyjne i&nbsp;uczenie maszynowe</h4>
+              <p>Programowanie dynamiczne w&nbsp;Elixirze i&nbsp;LFE, uczenie maszynowe w&nbsp;Elixirze z&nbsp;Livebookiem i&nbsp;Axonem, Phoenix z&nbsp;LiveView i&nbsp;Svelte oraz radio internetowe dla Raspberry Pi w&nbsp;Hy.</p>
             </div>
           </li>
           <li>
             <div class="when">2019</div>
             <div>
               <h4>Data science, Lambda School</h4>
-              <p>Kursy z przygotowania danych, testów statystycznych, algebry liniowej, regresji i klasyfikacji, wyzwań Kaggle, SQL i baz danych oraz wdrażania aplikacji data science.</p>
+              <p>Kursy z&nbsp;przygotowania danych, testów statystycznych, algebry liniowej, regresji i&nbsp;klasyfikacji, wyzwań Kaggle, SQL i&nbsp;baz danych oraz wdrażania aplikacji data science.</p>
             </div>
           </li>
           <li>
             <div class="when">2013–2018</div>
             <div>
-              <h4>Wkład w Ansible</h4>
-              <p>Napisanie modułu <code>homebrew_cask</code>, dodanie <code>upgrade_all</code> do modułu <code>homebrew</code> oraz poprawki i rozszerzenia modułów Homebrew na przestrzeni lat (scalone). <a href="https://github.com/ansible/ansible">ansible/ansible</a></p>
+              <h4>Wkład w&nbsp;Ansible</h4>
+              <p>Napisanie modułu <code>homebrew_cask</code>, dodanie <code>upgrade_all</code> do modułu <code>homebrew</code> oraz poprawki i&nbsp;rozszerzenia modułów Homebrew na przestrzeni lat (scalone). <a href="https://github.com/ansible/ansible">ansible/ansible</a></p>
             </div>
           </li>
           <li>
             <div class="when">2013–2014</div>
             <div>
-              <h4>Wkład w vim-endwise</h4>
+              <h4>Wkład w&nbsp;vim-endwise</h4>
               <p>Dodanie obsługi Elixira do vim-endwise autorstwa Tima Pope'a (scalone). <a href="https://github.com/tpope/vim-endwise">tpope/vim-endwise</a></p>
             </div>
           </li>
@@ -232,7 +238,7 @@
             <div class="when">2010</div>
             <div>
               <h4>Uniwersytet Cornella <span class="tag">B.S.</span></h4>
-              <p>Badania operacyjne: optymalizacja (programowanie liniowe, całkowitoliczbowe i dynamiczne), rachunek prawdopodobieństwa, statystyka, procesy stochastyczne i symulacja. Wciąż kształtują to, jak piszę oprogramowanie: najpierw modeluję problem, a potem pozwalam, by struktura modelu prowadziła kod.</p>
+              <p>Badania operacyjne: optymalizacja (programowanie liniowe, całkowitoliczbowe i&nbsp;dynamiczne), rachunek prawdopodobieństwa, statystyka, procesy stochastyczne i&nbsp;symulacja. Wciąż kształtują to, jak piszę oprogramowanie: najpierw modeluję problem, a&nbsp;potem pozwalam, by struktura modelu prowadziła kod.</p>
             </div>
           </li>
         </ol>
@@ -245,32 +251,32 @@
         <div class="projects">
           <div class="project">
             <h4><a href="https://github.com/danieljaouen/dotfiles">dotfiles</a></h4>
-            <p>Moje środowisko od 2013 roku: Spacemacs, tmux, zsh, git i starship. Lepton czyta je jako swoją konfigurację.</p>
+            <p>Moje środowisko od 2013 roku: Spacemacs, tmux, zsh, git i&nbsp;starship. Lepton czyta je jako swoją konfigurację.</p>
             <span class="lang">Python · shell</span>
           </div>
           <div class="project">
             <h4><a href="https://github.com/danieljaouen/2Password">2Password</a></h4>
-            <p>Natywny menedżer haseł dla macOS z lokalnym zaszyfrowanym plikiem sejfu, TOTP, generatorem haseł i bezpiecznym schowkiem.</p>
+            <p>Natywny menedżer haseł dla macOS z&nbsp;lokalnym zaszyfrowanym plikiem sejfu, TOTP, generatorem haseł i&nbsp;bezpiecznym schowkiem.</p>
             <span class="lang">Swift</span>
           </div>
           <div class="project">
             <h4><a href="https://github.com/danieljaouen/yvvid">Yvvid</a></h4>
-            <p>Naciśnij skrót, przeciągnij po siatce, a okno wskoczy na miejsce: menedżer okien w stylu Divvy dla Apple silicon.</p>
+            <p>Naciśnij skrót, przeciągnij po siatce, a&nbsp;okno wskoczy na miejsce: menedżer okien w&nbsp;stylu Divvy dla Apple silicon.</p>
             <span class="lang">Swift</span>
           </div>
           <div class="project">
             <h4><a href="https://github.com/danieljaouen/dynamic-programming-in-elixir">Programowanie dynamiczne</a></h4>
-            <p>Klasyczne problemy programowania dynamicznego w językach funkcyjnych, w Elixirze i <a href="https://github.com/danieljaouen/dynamic-programming-in-lfe">w LFE</a>.</p>
+            <p>Klasyczne problemy programowania dynamicznego w&nbsp;językach funkcyjnych, w&nbsp;Elixirze i&nbsp;<a href="https://github.com/danieljaouen/dynamic-programming-in-lfe">w&nbsp;LFE</a>.</p>
             <span class="lang">Elixir · LFE</span>
           </div>
           <div class="project">
             <h4><a href="https://github.com/danieljaouen/pi-radio-hylang">pi-radio</a></h4>
-            <p>Radio internetowe dla Raspberry Pi, z MPD, w Hy (Lisp na Pythonie) i Flasku.</p>
+            <p>Radio internetowe dla Raspberry Pi, z&nbsp;MPD, w&nbsp;Hy (Lisp na Pythonie) i&nbsp;Flasku.</p>
             <span class="lang">Hy</span>
           </div>
           <div class="project">
             <h4><a href="https://github.com/danieljaouen/phoenix_modal_example">Przykłady Phoenix</a></h4>
-            <p>Małe eksperymenty z Phoenix i LiveView: okna modalne, komponenty Svelte, wdrażanie z Dockerem.</p>
+            <p>Małe eksperymenty z&nbsp;Phoenix i&nbsp;LiveView: okna modalne, komponenty Svelte, wdrażanie z&nbsp;Dockerem.</p>
             <span class="lang">Elixir</span>
           </div>
         </div>
@@ -282,17 +288,17 @@
         <h2>Umiejętności</h2>
         <dl class="skills">
           <dt>Języki</dt>
-          <dd>Elixir i Erlang/OTP; Python; Swift; Lispy (LFE, Hy, Emacs Lisp); powłoka</dd>
+          <dd>Elixir i&nbsp;Erlang/OTP; Python; Swift; Lispy (LFE, Hy, Emacs Lisp); powłoka</dd>
           <dt>Systemy</dt>
-          <dd>Wnętrze Linuksa, rozruch i init, dm-crypt i systemy plików, terminale i sekwencje sterujące, protokół Wayland, sieci (netlink, DHCP, DNS, TLS, SSH), wirtualizacja aarch64 (QEMU, UTM) i Apple silicon (Asahi)</dd>
+          <dd>Wnętrze Linuksa, rozruch i&nbsp;init, dm-crypt i&nbsp;systemy plików, terminale i&nbsp;sekwencje sterujące, protokół Wayland, sieci (netlink, DHCP, DNS, TLS, SSH), wirtualizacja aarch64 (QEMU, UTM) i&nbsp;Apple silicon (Asahi)</dd>
           <dt>Web</dt>
-          <dd>Phoenix i LiveView, Svelte, serwery HTTP i odwrotne proxy, ACME i Let's Encrypt</dd>
-          <dt>Dane i matematyka</dt>
-          <dd>Optymalizacja i programowanie dynamiczne, statystyka, uczenie maszynowe w Elixirze (Livebook, Axon) i Pythonie</dd>
+          <dd>Phoenix i&nbsp;LiveView, Svelte, serwery HTTP i&nbsp;odwrotne proxy, ACME i&nbsp;Let's Encrypt</dd>
+          <dt>Dane i&nbsp;matematyka</dt>
+          <dd>Optymalizacja i&nbsp;programowanie dynamiczne, statystyka, uczenie maszynowe w&nbsp;Elixirze (Livebook, Axon) i&nbsp;Pythonie</dd>
           <dt>Sposób pracy</dt>
-          <dd>Wydania prowadzone testami (zestawy testów na hoście i w maszynie wirtualnej), dokumentacja przy każdej zmianie, automatyzacja z Ansible i skuteczna współpraca z agentami AI do programowania</dd>
+          <dd>Wydania prowadzone testami (zestawy testów na hoście i&nbsp;w maszynie wirtualnej), dokumentacja przy każdej zmianie, automatyzacja z&nbsp;Ansible i&nbsp;skuteczna współpraca z&nbsp;agentami AI do programowania</dd>
           <dt>Narzędzia</dt>
-          <dd>git i GitHub, Emacs i Spacemacs, Vim, tmux, zsh i fish</dd>
+          <dd>git i&nbsp;GitHub, Emacs i&nbsp;Spacemacs, Vim, tmux, zsh i&nbsp;fish</dd>
         </dl>
       </div>
     </section>
@@ -300,7 +306,7 @@
     <section id="contact">
       <div class="wrap">
         <h2>Napisz do mnie</h2>
-        <p class="contact-lede">Pytania o Leptona, pomysł na wspólny projekt albo po prostu chęć przywitania się: napisz e-mail.</p>
+        <p class="contact-lede">Pytania o&nbsp;Leptona, pomysł na wspólny projekt albo po prostu chęć przywitania się: napisz e-mail.</p>
         <div class="links">
           <a class="button primary" href="mailto:daniel@danieljaouen.com">
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3h13c.83 0 1.5.67 1.5 1.5v7c0 .83-.67 1.5-1.5 1.5h-13C.67 13 0 12.33 0 11.5v-7C0 3.67.67 3 1.5 3zm.3 1.5L8 8.6l6.2-4.1H1.8zM14.5 5.8 8.4 9.9a.75.75 0 0 1-.8 0L1.5 5.8v5.7h13V5.8z"/></svg>
@@ -315,7 +321,7 @@
   <footer>
     <div class="wrap">
       <span>© 2026 Daniel Jaouen</span>
-      <span>Witrynę serwuje <a href="https://trylepton.app/docs/web.html">httpd</a> Leptona, napisany w Elixirze.</span>
+      <span>Witrynę serwuje <a href="https://trylepton.app/docs/web.html">httpd</a> Leptona, napisany w&nbsp;Elixirze.</span>
     </div>
   </footer>
 </body>

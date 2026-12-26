@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Jaouen</title>
+  <meta name="description" content="Daniel Jaouen: vývoj softwaru, vzdělání v operačním výzkumu. Lepton – unixový operační systém, jehož uživatelský prostor je napsán v Elixiru.">
+  <meta property="og:title" content="Daniel Jaouen">
+  <meta property="og:description" content="Vývoj softwaru, vzdělání v operačním výzkumu. Lepton OS.">
+  <meta property="og:url" content="https://danieljaouen.com/cs/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="fil_PH">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="fi_FI">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="el_GR">
+  <link rel="canonical" href="https://danieljaouen.com/cs/">
+  <link rel="alternate" hreflang="en" href="https://danieljaouen.com/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://danieljaouen.com/zh-hant/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danieljaouen.com/zh-hans/">
+  <link rel="alternate" hreflang="ja" href="https://danieljaouen.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://danieljaouen.com/ko/">
+  <link rel="alternate" hreflang="th" href="https://danieljaouen.com/th/">
+  <link rel="alternate" hreflang="vi" href="https://danieljaouen.com/vi/">
+  <link rel="alternate" hreflang="fil" href="https://danieljaouen.com/fil/">
+  <link rel="alternate" hreflang="ms" href="https://danieljaouen.com/ms/">
+  <link rel="alternate" hreflang="es" href="https://danieljaouen.com/es/">
+  <link rel="alternate" hreflang="fr" href="https://danieljaouen.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://danieljaouen.com/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://danieljaouen.com/pt-br/">
+  <link rel="alternate" hreflang="it" href="https://danieljaouen.com/it/">
+  <link rel="alternate" hreflang="nl" href="https://danieljaouen.com/nl/">
+  <link rel="alternate" hreflang="sv" href="https://danieljaouen.com/sv/">
+  <link rel="alternate" hreflang="fi" href="https://danieljaouen.com/fi/">
+  <link rel="alternate" hreflang="pl" href="https://danieljaouen.com/pl/">
+  <link rel="alternate" hreflang="cs" href="https://danieljaouen.com/cs/">
+  <link rel="alternate" hreflang="el" href="https://danieljaouen.com/el/">
+  <link rel="alternate" hreflang="x-default" href="https://danieljaouen.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav aria-label="Web">
+    <div class="wrap">
+      <a class="name" href="/cs/">Daniel Jaouen</a>
+      <div class="right">
+        <ul class="sections">
+          <li><a href="#lepton">Lepton</a></li>
+          <li><a href="#experience">Zkušenosti</a></li>
+          <li><a href="#projects">Projekty</a></li>
+          <li><a href="#skills">Dovednosti</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+        <details class="langs">
+          <summary aria-label="Jazyk: Čeština"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm5.9 7.25h-2.7a12.7 12.7 0 0 0-1.1-5.1 6.5 6.5 0 0 1 3.8 5.1zM8 1.6c.8 1 1.6 3 1.7 5.65H6.3C6.4 4.6 7.2 2.6 8 1.6zM5.9 2.15a12.7 12.7 0 0 0-1.1 5.1H2.1a6.5 6.5 0 0 1 3.8-5.1zM2.1 8.75h2.7c.1 1.9.5 3.7 1.1 5.1a6.5 6.5 0 0 1-3.8-5.1zM8 14.4c-.8-1-1.6-3-1.7-5.65h3.4C9.6 11.4 8.8 13.4 8 14.4zm2.1-.55c.6-1.4 1-3.2 1.1-5.1h2.7a6.5 6.5 0 0 1-3.8 5.1z"/></svg><span>Čeština</span></summary>
+          <ul>
+            <li><a href="/" lang="en" hreflang="en">English</a></li>
+            <li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+            <li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+            <li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li>
+            <li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li>
+            <li><a href="/th/" lang="th" hreflang="th">ไทย</a></li>
+            <li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/fil/" lang="fil" hreflang="fil">Filipino</a></li>
+            <li><a href="/ms/" lang="ms" hreflang="ms">Bahasa Melayu</a></li>
+            <li><a href="/es/" lang="es" hreflang="es">Español</a></li>
+            <li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li>
+            <li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li>
+            <li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+            <li><a href="/it/" lang="it" hreflang="it">Italiano</a></li>
+            <li><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a></li>
+            <li><a href="/sv/" lang="sv" hreflang="sv">Svenska</a></li>
+            <li><a href="/fi/" lang="fi" hreflang="fi">Suomi</a></li>
+            <li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li>
+            <li><a href="/cs/" lang="cs" hreflang="cs" aria-current="page">Čeština</a></li>
+            <li><a href="/el/" lang="el" hreflang="el">Ελληνικά</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="wrap">
+        <h1>Daniel Jaouen</h1>
+        <p class="lede">
+          Vytvářím software a&nbsp;mám vzdělání v&nbsp;<strong>operačním výzkumu</strong>. Baví mě funkcionální jazyky, BEAM, Lispy a&nbsp;nástroje, které odpovídají tomu, jak už pracuji. Mým nejnovějším projektem je <strong>Lepton</strong>, operační systém, jehož celý uživatelský prostor je napsán v&nbsp;Elixiru.
+        </p>
+        <div class="links">
+          <a class="button primary" href="https://github.com/danieljaouen">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a class="button" href="https://trylepton.app/">Lepton OS</a>
+          <a class="button" href="https://word-quiz.app/">Word Quiz</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="lepton">
+      <div class="wrap">
+        <h2>Hlavní projekt</h2>
+        <div class="lepton-head">
+          <h3>Lepton OS</h3>
+          <span><a href="https://trylepton.app/">trylepton.app</a> · <a href="https://github.com/danieljaouen/lepton">zdrojový kód</a> · <a href="https://trylepton.app/docs/">dokumentace</a></span>
+        </div>
+        <p>
+          Unixový operační systém pro aarch64, jehož celý uživatelský prostor (init, síť, terminály, shell, coreutils, editor, multiplexer, git, webový server a&nbsp;desktop Wayland) je napsán v&nbsp;Elixiru a&nbsp;běží na BEAM jako PID&nbsp;1. Startuje z&nbsp;UEFI ISO v&nbsp;UTM nebo QEMU a&nbsp;přímo na Macích s&nbsp;Apple silicon, s&nbsp;jádrem Asahi. Konfigurují ho vaše vlastní dotfiles: klávesové zkratky Spacemacsu, tabulky kláves tmuxu, aliasy gitu a&nbsp;zsh i&nbsp;prompt starship se čtou přímo ze souborů.
+        </p>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><span class="num" data-stat="lines">86 000</span><span class="lbl">řádků Elixiru v&nbsp;systému</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="commands">236</span><span class="lbl">příkazů</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="tests">1 067</span><span class="lbl">autotestů, spouštěných v&nbsp;systému</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="releases">315</span><span class="lbl">vydání od 17.&nbsp;listopadu 2026</span></div>
+        </div>
+
+<pre class="stack" aria-label="Vrstvy Leptonu"><b>Elixir</b>   init (PID 1) · netlink + DHCP · TTY + VT emulator · lsh · coreutils
+         le (Spacemacs) · tmux · git · gh · ssh/sshd · httpd · Photon (Wayland)
+<b>OTP 29</b>   ERTS, kernel, stdlib, ssl, crypto, ssh
+<b>Linux</b>    Alpine linux-lts in VMs · Asahi on Apple silicon · GRUB (UEFI)</pre>
+
+        <ul class="features">
+          <li>
+            <h4>Systém</h4>
+            <p>Init, načítání modulů, síť s&nbsp;DHCP a&nbsp;DNS, Wi-Fi, Bluetooth, zvuk, úložiště USB a&nbsp;druhé displeje, uživatelé a&nbsp;sudo, služby, cron, NTP a&nbsp;tisk.</p>
+          </li>
+          <li>
+            <h4>Desktop</h4>
+            <p>Photon, kompozitor Wayland s&nbsp;klasickým desktopem: hlavní panel, nabídka Start a&nbsp;applety. Nativně spouští Firefox, se zadáváním japonštiny, korejštiny, arabštiny, hindštiny a&nbsp;dalších jazyků a&nbsp;s diktováním.</p>
+          </li>
+          <li>
+            <h4>Vývojářské nástroje</h4>
+            <p>Editor ve stylu Spacemacsu s&nbsp;Org mode a&nbsp;rozhraním ve stylu magitu, formátově kompatibilní git, který komunikuje s&nbsp;GitHubem, gh, klient a&nbsp;server SSH, PostgreSQL, Docker a&nbsp;QEMU pro virtuální počítače uvnitř Leptonu.</p>
+          </li>
+          <li>
+            <h4>Zabezpečení</h4>
+            <p>Šifrovaný datový oddíl (dm-crypt, vytvořený při instalaci nebo převedený na místě, odemykatelný přes SSH), šifrované domovské složky, správce hesel s&nbsp;přístupovými klíči a&nbsp;postkvantová výměna klíčů v&nbsp;SSH a&nbsp;TLS.</p>
+          </li>
+          <li>
+            <h4>Webový server</h4>
+            <p>httpd poskytuje soubory a&nbsp;funguje jako proxy pro aplikace Phoenix (i&nbsp;WebSockety), s&nbsp;HTTPS podle SNI, certifikáty Let's Encrypt (ověření přes HTTP i&nbsp;DNS), které sám obnovuje, omezením rychlosti a&nbsp;blokováním. Právě on poskytuje tento web.</p>
+          </li>
+          <li>
+            <h4>Sestavuje sám sebe</h4>
+            <p>I&nbsp;nástroje pro sestavení jsou v&nbsp;Elixiru: zapisovače cpio, FAT, ISO 9660 a&nbsp;El Torito a&nbsp;resolver závislostí ELF. Lepton se nyní vyvíjí, testuje a&nbsp;vydává přímo z&nbsp;Leptonu, včetně aktualizací toolchainu.</p>
+          </li>
+        </ul>
+
+        <div class="note">
+          <p>
+            Lepton vzniká ve spolupráci s&nbsp;Claude, modelem AI od Anthropicu, prostřednictvím Claude Code. Směr, návrh funkcí, jejich zkoušení v&nbsp;Leptonu a&nbsp;rozhodnutí o&nbsp;tom, co vyjde, jsou na mně; Claude se mnou píše velkou část kódu podle pravidel projektu: každá změna přichází s&nbsp;testy a&nbsp;dokumentací, každé vydání se testuje ve spuštěném virtuálním počítači a&nbsp;každé vydání dostává nové číslo verze.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Zkušenosti</h2>
+        <ol class="timeline" reversed>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Lepton OS <span class="tag">vlastní projekt</span></h4>
+              <p>Operační systém s&nbsp;uživatelským prostorem v&nbsp;Elixiru, od startu po desktop, ve vývoji od 17.&nbsp;listopadu 2026: <span data-stat="releases">315</span> vydání, každé otestované na hostiteli i&nbsp;uvnitř systému. <a href="https://trylepton.app/">trylepton.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Word Quiz</h4>
+              <p>Webová aplikace ve Phoenixu, hostovaná na Leptonu za jeho vlastním webovým serverem. <a href="https://word-quiz.app/">word-quiz.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Nativní aplikace pro macOS ve Swiftu</h4>
+              <p>2Password, správce hesel s&nbsp;jediným místním šifrovaným souborem trezoru (AES-256-GCM, kódy TOTP, import CSV), a&nbsp;Yvvid, správce oken s&nbsp;mřížkou pro Macy s&nbsp;Apple silicon.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2024</div>
+            <div>
+              <h4>Příspěvky do Elixiru</h4>
+              <p>Přidání aliasu <code>c</code> do <code>IEx.Helpers</code> přímo v&nbsp;jazyce Elixir (začleněno). <a href="https://github.com/elixir-lang/elixir">elixir-lang/elixir</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2022–2024</div>
+            <div>
+              <h4>Funkcionální programování a&nbsp;strojové učení</h4>
+              <p>Dynamické programování v&nbsp;Elixiru a&nbsp;LFE, strojové učení v&nbsp;Elixiru s&nbsp;Livebookem a&nbsp;Axonem, Phoenix s&nbsp;LiveView a&nbsp;Svelte a&nbsp;internetové rádio pro Raspberry Pi v&nbsp;Hy.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2019</div>
+            <div>
+              <h4>Datová věda, Lambda School</h4>
+              <p>Kurzy přípravy dat, statistických testů, lineární algebry, regrese a&nbsp;klasifikace, soutěže Kaggle, SQL a&nbsp;databáze a&nbsp;nasazování aplikací datové vědy.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2018</div>
+            <div>
+              <h4>Příspěvky do Ansible</h4>
+              <p>Modul <code>homebrew_cask</code>, přidání <code>upgrade_all</code> do modulu <code>homebrew</code> a&nbsp;opravy a&nbsp;rozšíření modulů Homebrew v&nbsp;průběhu let (začleněno). <a href="https://github.com/ansible/ansible">ansible/ansible</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2014</div>
+            <div>
+              <h4>Příspěvky do vim-endwise</h4>
+              <p>Přidání podpory Elixiru do vim-endwise od Tima Popea (začleněno). <a href="https://github.com/tpope/vim-endwise">tpope/vim-endwise</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2010</div>
+            <div>
+              <h4>Cornellova univerzita <span class="tag">B.S.</span></h4>
+              <p>Operační výzkum: optimalizace (lineární, celočíselné a&nbsp;dynamické programování), pravděpodobnost, statistika, stochastické procesy a&nbsp;simulace. Dodnes určuje, jak píšu software: nejdřív problém vymodelovat, pak nechat strukturu modelu vést kód.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Další projekty</h2>
+        <div class="projects">
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dotfiles">dotfiles</a></h4>
+            <p>Moje prostředí od roku 2013: Spacemacs, tmux, zsh, git a&nbsp;starship. Lepton ho čte jako svou konfiguraci.</p>
+            <span class="lang">Python · shell</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/2Password">2Password</a></h4>
+            <p>Nativní správce hesel pro macOS s&nbsp;místním šifrovaným souborem trezoru, TOTP, generátorem hesel a&nbsp;zabezpečenou schránkou.</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/yvvid">Yvvid</a></h4>
+            <p>Stiskněte zkratku, táhněte přes mřížku a&nbsp;okno se tam usadí: správce oken ve stylu Divvy pro Apple silicon.</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dynamic-programming-in-elixir">Dynamické programování</a></h4>
+            <p>Klasické úlohy dynamického programování ve funkcionálních jazycích, v&nbsp;Elixiru a&nbsp;<a href="https://github.com/danieljaouen/dynamic-programming-in-lfe">v&nbsp;LFE</a>.</p>
+            <span class="lang">Elixir · LFE</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/pi-radio-hylang">pi-radio</a></h4>
+            <p>Internetové rádio pro Raspberry Pi, s&nbsp;MPD, v&nbsp;Hy (Lisp nad Pythonem) a&nbsp;Flasku.</p>
+            <span class="lang">Hy</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/phoenix_modal_example">Příklady pro Phoenix</a></h4>
+            <p>Malé experimenty s&nbsp;Phoenixem a&nbsp;LiveView: modální okna, komponenty Svelte, nasazení přes Docker.</p>
+            <span class="lang">Elixir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Dovednosti</h2>
+        <dl class="skills">
+          <dt>Jazyky</dt>
+          <dd>Elixir a&nbsp;Erlang/OTP; Python; Swift; Lispy (LFE, Hy, Emacs Lisp); shell</dd>
+          <dt>Systémy</dt>
+          <dd>Vnitřní fungování Linuxu, start a&nbsp;init, dm-crypt a&nbsp;souborové systémy, terminály a&nbsp;escape sekvence, protokol Wayland, sítě (netlink, DHCP, DNS, TLS, SSH), virtualizace aarch64 (QEMU, UTM) a&nbsp;Apple silicon (Asahi)</dd>
+          <dt>Web</dt>
+          <dd>Phoenix a&nbsp;LiveView, Svelte, servery HTTP a&nbsp;reverzní proxy, ACME a&nbsp;Let's Encrypt</dd>
+          <dt>Data a&nbsp;matematika</dt>
+          <dd>Optimalizace a&nbsp;dynamické programování, statistika, strojové učení v&nbsp;Elixiru (Livebook, Axon) a&nbsp;Pythonu</dd>
+          <dt>Způsob práce</dt>
+          <dd>Vydání řízená testy (sady testů na hostiteli i&nbsp;ve virtuálním počítači), dokumentace ke každé změně, automatizace s&nbsp;Ansiblem a&nbsp;efektivní spolupráce s&nbsp;AI agenty pro programování</dd>
+          <dt>Nástroje</dt>
+          <dd>git a&nbsp;GitHub, Emacs a&nbsp;Spacemacs, Vim, tmux, zsh a&nbsp;fish</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Napište mi</h2>
+        <p class="contact-lede">Otázky k&nbsp;Leptonu, nápad na společný projekt, nebo jen pozdrav: napište mi e-mail.</p>
+        <div class="links">
+          <a class="button primary" href="mailto:daniel@danieljaouen.com">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3h13c.83 0 1.5.67 1.5 1.5v7c0 .83-.67 1.5-1.5 1.5h-13C.67 13 0 12.33 0 11.5v-7C0 3.67.67 3 1.5 3zm.3 1.5L8 8.6l6.2-4.1H1.8zM14.5 5.8 8.4 9.9a.75.75 0 0 1-.8 0L1.5 5.8v5.7h13V5.8z"/></svg>
+            daniel@danieljaouen.com
+          </a>
+          <a class="button" href="https://github.com/danieljaouen">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Daniel Jaouen</span>
+      <span>Web poskytuje <a href="https://trylepton.app/docs/web.html">httpd</a> Leptonu, napsaný v&nbsp;Elixiru.</span>
+    </div>
+  </footer>
+</body>
+</html>

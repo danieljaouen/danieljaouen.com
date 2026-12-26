@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Jaouen</title>
+  <meta name="description" content="Daniel Jaouen: ανάπτυξη λογισμικού, με υπόβαθρο στην επιχειρησιακή έρευνα. Δημιουργός του Lepton, ενός λειτουργικού συστήματος τύπου Unix του οποίου ο χώρος χρήστη είναι γραμμένος σε Elixir.">
+  <meta property="og:title" content="Daniel Jaouen">
+  <meta property="og:description" content="Ανάπτυξη λογισμικού, με υπόβαθρο στην επιχειρησιακή έρευνα. Δημιουργός του Lepton OS.">
+  <meta property="og:url" content="https://danieljaouen.com/el/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="el_GR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="fil_PH">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="fi_FI">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="cs_CZ">
+  <link rel="canonical" href="https://danieljaouen.com/el/">
+  <link rel="alternate" hreflang="en" href="https://danieljaouen.com/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://danieljaouen.com/zh-hant/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danieljaouen.com/zh-hans/">
+  <link rel="alternate" hreflang="ja" href="https://danieljaouen.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://danieljaouen.com/ko/">
+  <link rel="alternate" hreflang="th" href="https://danieljaouen.com/th/">
+  <link rel="alternate" hreflang="vi" href="https://danieljaouen.com/vi/">
+  <link rel="alternate" hreflang="fil" href="https://danieljaouen.com/fil/">
+  <link rel="alternate" hreflang="ms" href="https://danieljaouen.com/ms/">
+  <link rel="alternate" hreflang="es" href="https://danieljaouen.com/es/">
+  <link rel="alternate" hreflang="fr" href="https://danieljaouen.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://danieljaouen.com/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://danieljaouen.com/pt-br/">
+  <link rel="alternate" hreflang="it" href="https://danieljaouen.com/it/">
+  <link rel="alternate" hreflang="nl" href="https://danieljaouen.com/nl/">
+  <link rel="alternate" hreflang="sv" href="https://danieljaouen.com/sv/">
+  <link rel="alternate" hreflang="fi" href="https://danieljaouen.com/fi/">
+  <link rel="alternate" hreflang="pl" href="https://danieljaouen.com/pl/">
+  <link rel="alternate" hreflang="cs" href="https://danieljaouen.com/cs/">
+  <link rel="alternate" hreflang="el" href="https://danieljaouen.com/el/">
+  <link rel="alternate" hreflang="x-default" href="https://danieljaouen.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav aria-label="Ιστότοπος">
+    <div class="wrap">
+      <a class="name" href="/el/">Daniel Jaouen</a>
+      <div class="right">
+        <ul class="sections">
+          <li><a href="#lepton">Lepton</a></li>
+          <li><a href="#experience">Εμπειρία</a></li>
+          <li><a href="#projects">Έργα</a></li>
+          <li><a href="#skills">Δεξιότητες</a></li>
+          <li><a href="#contact">Επικοινωνία</a></li>
+        </ul>
+        <details class="langs">
+          <summary aria-label="Γλώσσα: Ελληνικά"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm5.9 7.25h-2.7a12.7 12.7 0 0 0-1.1-5.1 6.5 6.5 0 0 1 3.8 5.1zM8 1.6c.8 1 1.6 3 1.7 5.65H6.3C6.4 4.6 7.2 2.6 8 1.6zM5.9 2.15a12.7 12.7 0 0 0-1.1 5.1H2.1a6.5 6.5 0 0 1 3.8-5.1zM2.1 8.75h2.7c.1 1.9.5 3.7 1.1 5.1a6.5 6.5 0 0 1-3.8-5.1zM8 14.4c-.8-1-1.6-3-1.7-5.65h3.4C9.6 11.4 8.8 13.4 8 14.4zm2.1-.55c.6-1.4 1-3.2 1.1-5.1h2.7a6.5 6.5 0 0 1-3.8 5.1z"/></svg><span>Ελληνικά</span></summary>
+          <ul>
+            <li><a href="/" lang="en" hreflang="en">English</a></li>
+            <li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+            <li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+            <li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li>
+            <li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li>
+            <li><a href="/th/" lang="th" hreflang="th">ไทย</a></li>
+            <li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/fil/" lang="fil" hreflang="fil">Filipino</a></li>
+            <li><a href="/ms/" lang="ms" hreflang="ms">Bahasa Melayu</a></li>
+            <li><a href="/es/" lang="es" hreflang="es">Español</a></li>
+            <li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li>
+            <li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li>
+            <li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+            <li><a href="/it/" lang="it" hreflang="it">Italiano</a></li>
+            <li><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a></li>
+            <li><a href="/sv/" lang="sv" hreflang="sv">Svenska</a></li>
+            <li><a href="/fi/" lang="fi" hreflang="fi">Suomi</a></li>
+            <li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li>
+            <li><a href="/cs/" lang="cs" hreflang="cs">Čeština</a></li>
+            <li><a href="/el/" lang="el" hreflang="el" aria-current="page">Ελληνικά</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="wrap">
+        <h1>Daniel Jaouen</h1>
+        <p class="lede">
+          Ανάπτυξη λογισμικού, με υπόβαθρο στην <strong>επιχειρησιακή έρευνα</strong>. Μου αρέσουν οι συναρτησιακές γλώσσες, η BEAM, οι Lisp και τα εργαλεία που ταιριάζουν στον τρόπο που ήδη δουλεύω. Πιο πρόσφατα έφτιαξα το <strong>Lepton</strong>, ένα λειτουργικό σύστημα του οποίου ολόκληρος ο χώρος χρήστη είναι γραμμένος σε Elixir.
+        </p>
+        <div class="links">
+          <a class="button primary" href="https://github.com/danieljaouen">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a class="button" href="https://trylepton.app/">Lepton OS</a>
+          <a class="button" href="https://word-quiz.app/">Word Quiz</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="lepton">
+      <div class="wrap">
+        <h2>Κύριο έργο</h2>
+        <div class="lepton-head">
+          <h3>Lepton OS</h3>
+          <span><a href="https://trylepton.app/">trylepton.app</a> · <a href="https://github.com/danieljaouen/lepton">πηγαίος κώδικας</a> · <a href="https://trylepton.app/docs/">τεκμηρίωση</a></span>
+        </div>
+        <p>
+          Ένα λειτουργικό σύστημα τύπου Unix για aarch64, του οποίου ολόκληρος ο χώρος χρήστη (init, δικτύωση, τερματικά, το κέλυφος, coreutils, ένας επεξεργαστής κειμένου, ένας πολυπλέκτης, git, ένας διακομιστής ιστού και μια επιφάνεια εργασίας Wayland) είναι γραμμένος σε Elixir και τρέχει στη BEAM ως PID&nbsp;1. Εκκινεί από ένα UEFI ISO στο UTM ή στο QEMU, καθώς και απευθείας σε Mac με Apple silicon, με τον πυρήνα Asahi. Ρυθμίζεται από τα δικά σας dotfiles: οι συντομεύσεις του Spacemacs, οι πίνακες πλήκτρων του tmux, τα aliases του git και του zsh και η γραμμή εντολών του starship διαβάζονται απευθείας από τα αρχεία.
+        </p>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><span class="num" data-stat="lines">86.000</span><span class="lbl">γραμμές Elixir στο σύστημα</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="commands">236</span><span class="lbl">εντολές</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="tests">1.067</span><span class="lbl">αυτοέλεγχοι, που εκτελούνται μέσα στο σύστημα</span></div>
+          <div class="stat" role="listitem"><span class="num" data-stat="releases">315</span><span class="lbl">εκδόσεις από τις 17&nbsp;Νοεμβρίου 2026</span></div>
+        </div>
+
+<pre class="stack" aria-label="Τα επίπεδα του Lepton"><b>Elixir</b>   init (PID 1) · netlink + DHCP · TTY + VT emulator · lsh · coreutils
+         le (Spacemacs) · tmux · git · gh · ssh/sshd · httpd · Photon (Wayland)
+<b>OTP 29</b>   ERTS, kernel, stdlib, ssl, crypto, ssh
+<b>Linux</b>    Alpine linux-lts in VMs · Asahi on Apple silicon · GRUB (UEFI)</pre>
+
+        <ul class="features">
+          <li>
+            <h4>Το σύστημα</h4>
+            <p>Init, φόρτωση αρθρωμάτων, δικτύωση με DHCP και DNS, Wi-Fi, Bluetooth, ήχος, αποθήκευση USB και δεύτερες οθόνες, χρήστες και sudo, υπηρεσίες, cron, NTP και εκτύπωση.</p>
+          </li>
+          <li>
+            <h4>Επιφάνεια εργασίας</h4>
+            <p>Photon, ένας συνθέτης Wayland με κλασική επιφάνεια εργασίας: γραμμή εργασιών, μενού Start και μικροεφαρμογές. Τρέχει εγγενώς τον Firefox, με εισαγωγή κειμένου σε ιαπωνικά, κορεατικά, αραβικά, χίντι και άλλες γλώσσες, καθώς και υπαγόρευση.</p>
+          </li>
+          <li>
+            <h4>Εργαλεία ανάπτυξης</h4>
+            <p>Ένας επεξεργαστής κειμένου σε στιλ Spacemacs με Org mode και διεπαφή σε στιλ magit, ένα git συμβατό ως προς τη μορφή που επικοινωνεί με το GitHub, gh, πελάτης και διακομιστής SSH, PostgreSQL, Docker και QEMU για εικονικές μηχανές μέσα στο Lepton.</p>
+          </li>
+          <li>
+            <h4>Ασφάλεια</h4>
+            <p>Κρυπτογραφημένο διαμέρισμα δεδομένων (dm-crypt, που δημιουργείται κατά την εγκατάσταση ή μετατρέπεται επί τόπου, με ξεκλείδωμα μέσω SSH), κρυπτογραφημένοι προσωπικοί φάκελοι, διαχειριστής κωδικών πρόσβασης με passkeys και μετακβαντική ανταλλαγή κλειδιών σε SSH και TLS.</p>
+          </li>
+          <li>
+            <h4>Διακομιστής ιστού</h4>
+            <p>Ο httpd σερβίρει αρχεία και λειτουργεί ως διακομιστής μεσολάβησης για εφαρμογές Phoenix (και για WebSockets), με HTTPS μέσω SNI, πιστοποιητικά Let's Encrypt (έλεγχοι HTTP και DNS) που ανανεώνει μόνος του, όρια ρυθμού και αποκλεισμούς. Αυτός σερβίρει αυτόν τον ιστότοπο.</p>
+          </li>
+          <li>
+            <h4>Χτίζεται από τον εαυτό του</h4>
+            <p>Και τα εργαλεία κατασκευής είναι σε Elixir: εγγραφείς cpio, FAT, ISO 9660 και El Torito και ένας επιλυτής εξαρτήσεων ELF. Το Lepton πλέον αναπτύσσεται, δοκιμάζεται και κυκλοφορεί μέσα από το ίδιο το Lepton, μαζί με τις ενημερώσεις της αλυσίδας εργαλείων.</p>
+          </li>
+        </ul>
+
+        <div class="note">
+          <p>
+            Έφτιαξα το Lepton σε συνεργασία με το Claude, το μοντέλο τεχνητής νοημοσύνης της Anthropic, μέσω του Claude Code. Εγώ έδινα την κατεύθυνση, σχεδίαζα τις λειτουργίες, τις δοκίμαζα στο Lepton και αποφάσιζα τι θα κυκλοφορήσει· το Claude έγραψε μαζί μου μεγάλο μέρος του κώδικα, σύμφωνα με τους κανόνες του έργου: κάθε αλλαγή συνοδεύεται από δοκιμές και τεκμηρίωση, κάθε έκδοση δοκιμάζεται μέσα σε μια εικονική μηχανή σε λειτουργία και κάθε έκδοση παίρνει νέο αριθμό έκδοσης.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Εμπειρία</h2>
+        <ol class="timeline" reversed>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Lepton OS <span class="tag">δημιουργία</span></h4>
+              <p>Ένα λειτουργικό σύστημα με χώρο χρήστη σε Elixir, από την εκκίνηση ως την επιφάνεια εργασίας, υπό ανάπτυξη από τις 17&nbsp;Νοεμβρίου 2026: <span data-stat="releases">315</span> εκδόσεις, η καθεμία δοκιμασμένη στον κεντρικό υπολογιστή και μέσα στο σύστημα. <a href="https://trylepton.app/">trylepton.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Word Quiz</h4>
+              <p>Μια διαδικτυακή εφαρμογή Phoenix, που φιλοξενείται στο Lepton πίσω από τον δικό του διακομιστή ιστού. <a href="https://word-quiz.app/">word-quiz.app</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <div>
+              <h4>Εγγενείς εφαρμογές macOS σε Swift</h4>
+              <p>Το 2Password, ένας διαχειριστής κωδικών πρόσβασης με ένα μόνο τοπικό κρυπτογραφημένο αρχείο θησαυροφυλακίου (AES-256-GCM, κωδικοί TOTP, εισαγωγή CSV), και το Yvvid, ένας διαχειριστής παραθύρων με πλέγμα για Mac με Apple silicon.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2024</div>
+            <div>
+              <h4>Συνεισφορά στην Elixir</h4>
+              <p>Πρόσθεσα το alias <code>c</code> στο <code>IEx.Helpers</code> στην ίδια τη γλώσσα Elixir (συγχωνεύτηκε). <a href="https://github.com/elixir-lang/elixir">elixir-lang/elixir</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2022–2024</div>
+            <div>
+              <h4>Συναρτησιακός προγραμματισμός και μηχανική μάθηση</h4>
+              <p>Δυναμικός προγραμματισμός σε Elixir και LFE, μηχανική μάθηση σε Elixir με Livebook και Axon, Phoenix με LiveView και Svelte, και ένα διαδικτυακό ραδιόφωνο για το Raspberry Pi σε Hy.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2019</div>
+            <div>
+              <h4>Επιστήμη δεδομένων, Lambda School</h4>
+              <p>Μαθήματα στην προετοιμασία δεδομένων, στατιστικούς ελέγχους, γραμμική άλγεβρα, παλινδρόμηση και ταξινόμηση, διαγωνισμούς Kaggle, SQL και βάσεις δεδομένων, και ανάπτυξη εφαρμογών επιστήμης δεδομένων.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2018</div>
+            <div>
+              <h4>Συνεισφορά στο Ansible</h4>
+              <p>Έγραψα το άρθρωμα <code>homebrew_cask</code>, πρόσθεσα το <code>upgrade_all</code> στο άρθρωμα <code>homebrew</code> και διόρθωσα και επέκτεινα τα αρθρώματα Homebrew με τα χρόνια (συγχωνεύτηκαν). <a href="https://github.com/ansible/ansible">ansible/ansible</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2013–2014</div>
+            <div>
+              <h4>Συνεισφορά στο vim-endwise</h4>
+              <p>Πρόσθεσα υποστήριξη για Elixir στο vim-endwise του Tim Pope (συγχωνεύτηκε). <a href="https://github.com/tpope/vim-endwise">tpope/vim-endwise</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2010</div>
+            <div>
+              <h4>Πανεπιστήμιο Cornell <span class="tag">B.S.</span></h4>
+              <p>Επιχειρησιακή έρευνα: βελτιστοποίηση (γραμμικός, ακέραιος και δυναμικός προγραμματισμός), πιθανότητες, στατιστική, στοχαστικές διαδικασίες και προσομοίωση. Ακόμη διαμορφώνει τον τρόπο που γράφω λογισμικό: πρώτα μοντελοποιώ το πρόβλημα και μετά αφήνω τη δομή του μοντέλου να καθοδηγήσει τον κώδικα.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Άλλα έργα</h2>
+        <div class="projects">
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dotfiles">dotfiles</a></h4>
+            <p>Το περιβάλλον μου από το 2013: Spacemacs, tmux, zsh, git και starship. Το Lepton το διαβάζει ως τις ρυθμίσεις του.</p>
+            <span class="lang">Python · shell</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/2Password">2Password</a></h4>
+            <p>Ένας εγγενής διαχειριστής κωδικών πρόσβασης για macOS με τοπικό κρυπτογραφημένο αρχείο θησαυροφυλακίου, TOTP, γεννήτρια κωδικών και ασφαλές πρόχειρο.</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/yvvid">Yvvid</a></h4>
+            <p>Πατήστε μια συντόμευση, σύρετε πάνω σε ένα πλέγμα και το παράθυρο μπαίνει εκεί: ένας διαχειριστής παραθύρων σε στιλ Divvy για Apple silicon.</p>
+            <span class="lang">Swift</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/dynamic-programming-in-elixir">Δυναμικός προγραμματισμός</a></h4>
+            <p>Κλασικά προβλήματα δυναμικού προγραμματισμού σε συναρτησιακές γλώσσες, σε Elixir και <a href="https://github.com/danieljaouen/dynamic-programming-in-lfe">σε LFE</a>.</p>
+            <span class="lang">Elixir · LFE</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/pi-radio-hylang">pi-radio</a></h4>
+            <p>Ένα διαδικτυακό ραδιόφωνο για το Raspberry Pi, με MPD, σε Hy (μια Lisp πάνω στην Python) και Flask.</p>
+            <span class="lang">Hy</span>
+          </div>
+          <div class="project">
+            <h4><a href="https://github.com/danieljaouen/phoenix_modal_example">Παραδείγματα Phoenix</a></h4>
+            <p>Μικρά πειράματα με Phoenix και LiveView: αναδυόμενα παράθυρα, στοιχεία Svelte, ανάπτυξη με Docker.</p>
+            <span class="lang">Elixir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Δεξιότητες</h2>
+        <dl class="skills">
+          <dt>Γλώσσες</dt>
+          <dd>Elixir και Erlang/OTP· Python· Swift· Lisp (LFE, Hy, Emacs Lisp)· κέλυφος</dd>
+          <dt>Συστήματα</dt>
+          <dd>Εσωτερική λειτουργία του Linux, εκκίνηση και init, dm-crypt και συστήματα αρχείων, τερματικά και ακολουθίες διαφυγής, το πρωτόκολλο Wayland, δικτύωση (netlink, DHCP, DNS, TLS, SSH), εικονικοποίηση aarch64 (QEMU, UTM) και Apple silicon (Asahi)</dd>
+          <dt>Web</dt>
+          <dd>Phoenix και LiveView, Svelte, διακομιστές HTTP και αντίστροφοι διακομιστές μεσολάβησης, ACME και Let's Encrypt</dd>
+          <dt>Δεδομένα και μαθηματικά</dt>
+          <dd>Βελτιστοποίηση και δυναμικός προγραμματισμός, στατιστική, μηχανική μάθηση σε Elixir (Livebook, Axon) και Python</dd>
+          <dt>Πρακτικές</dt>
+          <dd>Εκδόσεις καθοδηγούμενες από δοκιμές (σουίτες στον κεντρικό υπολογιστή και μέσα στην εικονική μηχανή), τεκμηρίωση με κάθε αλλαγή, αυτοματοποίηση με Ansible και αποτελεσματική συνεργασία με πράκτορες προγραμματισμού τεχνητής νοημοσύνης</dd>
+          <dt>Εργαλεία</dt>
+          <dd>git και GitHub, Emacs και Spacemacs, Vim, tmux, zsh και fish</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Επικοινωνήστε μαζί μου</h2>
+        <p class="contact-lede">Ερωτήσεις για το Lepton, μια ιδέα για κοινή δουλειά ή απλώς ένα γεια: στείλτε μου email.</p>
+        <div class="links">
+          <a class="button primary" href="mailto:daniel@danieljaouen.com">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3h13c.83 0 1.5.67 1.5 1.5v7c0 .83-.67 1.5-1.5 1.5h-13C.67 13 0 12.33 0 11.5v-7C0 3.67.67 3 1.5 3zm.3 1.5L8 8.6l6.2-4.1H1.8zM14.5 5.8 8.4 9.9a.75.75 0 0 1-.8 0L1.5 5.8v5.7h13V5.8z"/></svg>
+            daniel@danieljaouen.com
+          </a>
+          <a class="button" href="https://github.com/danieljaouen">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Daniel Jaouen</span>
+      <span>Σερβίρεται από τον <a href="https://trylepton.app/docs/web.html">httpd</a> του Lepton, γραμμένο σε Elixir.</span>
+    </div>
+  </footer>
+</body>
+</html>
